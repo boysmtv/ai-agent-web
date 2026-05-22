@@ -1,0 +1,42 @@
+[
+  {
+    "id": "approval-action-51a8758338",
+    "approvalId": "approval-da326ad063",
+    "decision": "approved",
+    "actor": "smoke-reviewer",
+    "note": "smoke-reviewer marked approval as Approved.",
+    "createdAt": "2026-05-09T13:28:34.490284+00:00"
+  },
+  {
+    "id": "approval-action-38de2991eb",
+    "note": "web-operator marked approval as Approved.",
+    "actor": "web-operator",
+    "decision": "approved",
+    "createdAt": "2026-05-09T09:48:13.261485+00:00",
+    "approvalId": "approval-766b9ce301"
+  },
+  {
+    "id": "approval-action-7027e21593",
+    "note": "smoke-reviewer marked approval as Approved.",
+    "actor": "smoke-reviewer",
+    "decision": "approved",
+    "createdAt": "2026-05-09T13:16:20.936358+00:00",
+    "approvalId": "approval-80c3239348"
+  },
+  {
+    "id": "approval-action-7376211234",
+    "note": "smoke-reviewer marked approval as Approved.",
+    "actor": "smoke-reviewer",
+    "decision": "approved",
+    "createdAt": "2026-05-09T13:16:27.151456+00:00",
+    "approvalId": "approval-a73fccb4c4"
+  },
+  {
+    "id": "approval-action-d1aa7e0a92",
+    "note": "smoke-reviewer marked approval as Approved.",
+    "actor": "smoke-reviewer",
+    "decision": "approved",
+    "createdAt": "2026-05-09T13:28:26.965557+00:00",
+    "approvalId": "approval-577b6df216"
+  }
+]

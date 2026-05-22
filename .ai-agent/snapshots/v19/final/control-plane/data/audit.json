@@ -1,0 +1,393 @@
+[
+  {
+    "id": "audit-3b8a1c3ae2",
+    "timestamp": "2026-05-09T13:28:36.186151+00:00",
+    "actor": "Platform Owner",
+    "action": "run.launch",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "summary": "Launched run web-run-01c8eed3.",
+    "details": {
+      "brief": "brief.v2.md",
+      "runnerMode": "process"
+    }
+  },
+  {
+    "id": "audit-02fcf71007",
+    "actor": "Platform Owner",
+    "action": "session.login",
+    "details": {
+      "role": "Owner"
+    },
+    "summary": "Session Login",
+    "projectId": "",
+    "timestamp": "2026-05-09T09:45:48.973821+00:00"
+  },
+  {
+    "id": "audit-05025aeaa3",
+    "actor": "Platform Owner",
+    "action": "project.create",
+    "details": {
+      "intent": "discussion",
+      "stackId": "kotlin-cli",
+      "category": "CLI Tooling",
+      "workspace": "Shared Delivery Workspace",
+      "primaryGoal": "Consultation / discussion",
+      "capabilities": "Consultation / discussion",
+      "targetPlatform": "cli"
+    },
+    "summary": "Created project ATM Discussion Smoke.",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:21.394913+00:00"
+  },
+  {
+    "id": "audit-0632004367",
+    "actor": "Platform Owner",
+    "action": "brief.submit_review",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Submitted brief.v2.md for review.",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:24.294710+00:00"
+  },
+  {
+    "id": "audit-1d27df4877",
+    "actor": "Platform Owner",
+    "action": "run.launch",
+    "details": {
+      "brief": "brief.v2.md",
+      "runnerMode": "process"
+    },
+    "summary": "Launched run web-run-740999f1.",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:28.506428+00:00"
+  },
+  {
+    "id": "audit-1e94c8b97e",
+    "actor": "smoke-reviewer",
+    "action": "approval.update",
+    "details": {
+      "decision": "approved",
+      "approvalId": "approval-a73fccb4c4"
+    },
+    "summary": "Approved approval approval-a73fccb4c4.",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:16:27.165688+00:00"
+  },
+  {
+    "id": "audit-3fd1658440",
+    "actor": "Platform Owner",
+    "action": "session.login",
+    "details": {
+      "role": "Owner"
+    },
+    "summary": "Session Login",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:28:21.233167+00:00"
+  },
+  {
+    "id": "audit-43d03c4002",
+    "actor": "Platform Owner",
+    "action": "project.create",
+    "details": {
+      "intent": "delivery",
+      "stackId": "kotlin-cli",
+      "category": "CLI Tooling",
+      "workspace": "Shared Delivery Workspace",
+      "primaryGoal": "Build new app",
+      "capabilities": "Build new app, Testing",
+      "targetPlatform": "cli"
+    },
+    "summary": "Created project ATM Delivery Smoke.",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:28.355145+00:00"
+  },
+  {
+    "id": "audit-467fa13621",
+    "actor": "Platform Owner",
+    "action": "brief.create",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Created brief.v2.md.",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:29.770802+00:00"
+  },
+  {
+    "id": "audit-518e2c3112",
+    "actor": "Platform Owner",
+    "action": "brief.publish",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Published brief.v2.md.",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:27.316988+00:00"
+  },
+  {
+    "id": "audit-5216c7dbe1",
+    "actor": "Platform Owner",
+    "action": "session.login",
+    "details": {
+      "role": "Owner"
+    },
+    "summary": "Session Login",
+    "projectId": "",
+    "timestamp": "2026-05-09T10:10:34.433206+00:00"
+  },
+  {
+    "id": "audit-608b94678f",
+    "actor": "Platform Owner",
+    "action": "brief.submit_review",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Submitted brief.v2.md for review.",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:31.694441+00:00"
+  },
+  {
+    "id": "audit-626cd3366b",
+    "actor": "Platform Owner",
+    "action": "brief.submit_review",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Submitted brief.v2.md for review.",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:19.332487+00:00"
+  },
+  {
+    "id": "audit-64a7574aba",
+    "actor": "Platform Owner",
+    "action": "session.login",
+    "details": {
+      "role": "Owner"
+    },
+    "summary": "Session Login",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:28:17.527049+00:00"
+  },
+  {
+    "id": "audit-6d934858a6",
+    "actor": "Platform Owner",
+    "action": "project.create",
+    "details": {
+      "intent": "delivery",
+      "stackId": "kotlin-cli",
+      "category": "CLI Tooling",
+      "workspace": "Shared Delivery Workspace",
+      "primaryGoal": "Build new app",
+      "capabilities": "Build new app, Testing",
+      "targetPlatform": "cli"
+    },
+    "summary": "Created project ATM Delivery Smoke.",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:22.251961+00:00"
+  },
+  {
+    "id": "audit-6fa2abc47e",
+    "actor": "Platform Owner",
+    "action": "session.login",
+    "details": {
+      "role": "Owner"
+    },
+    "summary": "Session Login",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:17:17.449224+00:00"
+  },
+  {
+    "id": "audit-7401e95263",
+    "actor": "Guest Operator",
+    "action": "session.logout",
+    "details": {
+      "role": "Reviewer"
+    },
+    "summary": "Session Logout",
+    "projectId": "",
+    "timestamp": "2026-05-09T10:10:30.552509+00:00"
+  },
+  {
+    "id": "audit-9023c34135",
+    "actor": "Platform Owner",
+    "action": "brief.submit_review",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Submitted brief.v2.md for review.",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:25.183362+00:00"
+  },
+  {
+    "id": "audit-9b75512c37",
+    "actor": "Platform Owner",
+    "action": "brief.publish",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Published brief.v2.md.",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:21.282674+00:00"
+  },
+  {
+    "id": "audit-a9c8ab5792",
+    "actor": "smoke-reviewer",
+    "action": "approval.update",
+    "details": {
+      "decision": "approved",
+      "approvalId": "approval-da326ad063"
+    },
+    "summary": "Approved approval approval-da326ad063.",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:28:34.504013+00:00"
+  },
+  {
+    "id": "audit-aafbb88f50",
+    "actor": "smoke-reviewer",
+    "action": "approval.update",
+    "details": {
+      "decision": "approved",
+      "approvalId": "approval-80c3239348"
+    },
+    "summary": "Approved approval approval-80c3239348.",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:16:20.952860+00:00"
+  },
+  {
+    "id": "audit-ac4222b70a",
+    "actor": "Guest Operator",
+    "action": "session.logout",
+    "details": {
+      "role": "Reviewer"
+    },
+    "summary": "Session Logout",
+    "projectId": "",
+    "timestamp": "2026-05-09T09:45:47.626017+00:00"
+  },
+  {
+    "id": "audit-b8b5392d42",
+    "actor": "Platform Owner",
+    "action": "brief.publish",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Published brief.v2.md.",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:27.550886+00:00"
+  },
+  {
+    "id": "audit-c9df18254a",
+    "actor": "Platform Owner",
+    "action": "session.login",
+    "details": {
+      "role": "Owner"
+    },
+    "summary": "Session Login",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:16:16.452351+00:00"
+  },
+  {
+    "id": "audit-db945b4a24",
+    "actor": "Platform Owner",
+    "action": "brief.publish",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Published brief.v2.md.",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:34.885735+00:00"
+  },
+  {
+    "id": "audit-e046452282",
+    "actor": "Platform Owner",
+    "action": "project.create",
+    "details": {
+      "intent": "discussion",
+      "stackId": "kotlin-cli",
+      "category": "CLI Tooling",
+      "workspace": "Shared Delivery Workspace",
+      "primaryGoal": "Consultation / discussion",
+      "capabilities": "Consultation / discussion",
+      "targetPlatform": "cli"
+    },
+    "summary": "Created project ATM Discussion Smoke.",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:16.685672+00:00"
+  },
+  {
+    "id": "audit-ee448a6b38",
+    "actor": "smoke-reviewer",
+    "action": "approval.update",
+    "details": {
+      "decision": "approved",
+      "approvalId": "approval-577b6df216"
+    },
+    "summary": "Approved approval approval-577b6df216.",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:28:26.979111+00:00"
+  },
+  {
+    "id": "audit-f1b7ac4110",
+    "actor": "Platform Owner",
+    "action": "brief.create",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Created brief.v2.md.",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:17.912385+00:00"
+  },
+  {
+    "id": "audit-f6630e25b0",
+    "actor": "web-operator",
+    "action": "approval.update",
+    "details": {
+      "decision": "approved",
+      "approvalId": "approval-766b9ce301"
+    },
+    "summary": "Approved approval approval-766b9ce301.",
+    "projectId": "",
+    "timestamp": "2026-05-09T09:48:13.273748+00:00"
+  },
+  {
+    "id": "audit-fbeba2024a",
+    "actor": "Platform Owner",
+    "action": "brief.create",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Created brief.v2.md.",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4",
+    "timestamp": "2026-05-09T13:16:23.582165+00:00"
+  },
+  {
+    "id": "audit-fd84341954",
+    "actor": "Platform Owner",
+    "action": "brief.create",
+    "details": {
+      "brief": "brief.v2.md"
+    },
+    "summary": "Created brief.v2.md.",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk",
+    "timestamp": "2026-05-09T13:28:22.826137+00:00"
+  },
+  {
+    "id": "audit-ff5c1db8bd",
+    "actor": "Platform Owner",
+    "action": "session.login",
+    "details": {
+      "role": "Owner"
+    },
+    "summary": "Session Login",
+    "projectId": "",
+    "timestamp": "2026-05-09T13:16:14.139510+00:00"
+  },
+  {
+    "id": "audit-seed-1",
+    "actor": "Runtime Core",
+    "action": "version.promote",
+    "summary": "Promoted the web dashboard baseline to the latest active version.",
+    "projectId": "ai-agent-web",
+    "timestamp": "2026-05-09T09:45:44.933616+00:00"
+  }
+]

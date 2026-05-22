@@ -1,0 +1,718 @@
+{
+  "flows": [
+    {
+      "name": "api-client",
+      "entrypoints": [],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "app-router",
+      "entrypoints": [],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "barchartone",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/charts/bar/BarChartOne.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "calendar",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/calendar/page.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/components/calendar/Calendar.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "charttab",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/common/ChartTab.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "componentcard",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/common/ComponentCard.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "countrymap",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/CountryMap.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "defaultmodal",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/DefaultModal.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "delete",
+      "entrypoints": [
+        "final/app/api/[...path]/route.ts",
+        "final/control-plane/app/main.py"
+      ],
+      "domain_functions": [
+        "final/app/api/[...path]/route.ts:DELETE",
+        "final/control-plane/app/main.py:delete"
+      ],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "demographiccard",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/DemographicCard.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "ecommercemetrics",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/EcommerceMetrics.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "form",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(forms)/form-elements/page.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignInForm.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignUpForm.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/FormInModal.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/components/form/Form.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/components/form/Label.tsx"
+      ],
+      "domain_functions": [
+        "final/app/_components/project-create-form.tsx:formatRequirementLabel",
+        "final/app/_components/project-create-form.tsx:ProjectCreateForm",
+        "final/app/_components/project-register-form.tsx:ProjectRegisterForm",
+        "final/app/_components/ui.tsx:formatJakartaDateTime"
+      ],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "forminmodal",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/FormInModal.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "fullscreenmodal",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/FullScreenModal.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "gridshape",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/common/GridShape.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "linechartone",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/charts/line/LineChartOne.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "main.py",
+      "entrypoints": [
+        "final/control-plane/app/main.py"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "modalbasedalerts",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/ModalBasedAlerts.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "monthlysaleschart",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/MonthlySalesChart.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "monthlytarget",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/MonthlyTarget.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "pagebreadcrumb",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/common/PageBreadCrumb.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "recentorders",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/RecentOrders.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "run",
+      "entrypoints": [
+        "final/app/_components/brief-studio.tsx",
+        "final/app/_components/project-create-form.tsx",
+        "final/app/_components/project-run-panel.tsx",
+        "final/app/_components/project-run-panel.tsx",
+        "final/app/_components/project-run-panel.tsx",
+        "final/app/_components/run-control-panel.tsx"
+      ],
+      "domain_functions": [
+        "final/app/_components/brief-studio.tsx:runSelected",
+        "final/app/_components/project-create-form.tsx:runAnalysis",
+        "final/app/_components/project-run-panel.tsx:ProjectRunPanel",
+        "final/app/_components/project-run-panel.tsx:loadRunnerHealth",
+        "final/app/_components/run-control-panel.tsx:RunControlPanel",
+        "final/app/_components/run-live-view.tsx:RunLiveView",
+        "final/app/_components/runs-browser.tsx:RunsBrowser",
+        "final/app/_lib/control-plane.ts:getRuns"
+      ],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "signinform",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignInForm.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "signupform",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignUpForm.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "start",
+      "entrypoints": [
+        "final/control-plane/app/main.py"
+      ],
+      "domain_functions": [
+        "final/control-plane/app/main.py:start"
+      ],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "state",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/InputStates.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "statisticschart",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/StatisticsChart.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "themetogglebutton",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/common/ThemeToggleButton.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "themetogglertwo",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/common/ThemeTogglerTwo.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "ui",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/alerts/page.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/avatars/page.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/badge/page.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/buttons/page.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/images/page.tsx",
+        "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/modals/page.tsx"
+      ],
+      "domain_functions": [
+        "brief/assets/free-nextjs-admin-dashboard/src/layout/AppSidebar.tsx:renderMenuItems",
+        "final/app/_components/project-create-form.tsx:formatRequirementLabel",
+        "final/app/_components/project-create-form.tsx:renderRequirementValue",
+        "final/app/_lib/session.ts:requireSession",
+        "final/app/api/[...path]/route.ts:buildTargetUrl",
+        "final/control-plane/app/main.py:_build_requirement_sections",
+        "final/control-plane/app/main.py:build_uri",
+        "final/control-plane/app/main.py:auth_database_required"
+      ],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    {
+      "name": "verticallycenteredmodal",
+      "entrypoints": [
+        "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/VerticallyCenteredModal.tsx"
+      ],
+      "domain_functions": [],
+      "tests": [],
+      "docs": [
+        ".ai-agent/memory/api_contracts.json",
+        ".ai-agent/memory/architecture_map.json",
+        ".ai-agent/memory/change_log.json",
+        ".ai-agent/memory/engineering_guidance.json",
+        ".ai-agent/memory/feature_catalog.json",
+        ".ai-agent/memory/flow_map.json"
+      ],
+      "notes": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    }
+  ],
+  "updated_at": "2026-05-11T10:23:15.251663+00:00"
+}

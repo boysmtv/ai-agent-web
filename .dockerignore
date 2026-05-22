@@ -1,0 +1,7 @@
+.next
+node_modules
+control-plane/data
+npm-debug.log
+yarn-error.log
+Dockerfile
+README.md

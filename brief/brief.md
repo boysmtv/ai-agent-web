@@ -1,0 +1,128 @@
+# BRIEF — Current Active Baseline
+
+## Current Version
+- Active baseline for this project is `v19`
+- All brief files now live in the `brief/` directory beside `final/`
+- See [brief.v1.md](./brief.v1.md) for the runtime core baseline
+- See [brief.v2.md](./brief.v2.md) for the current web frontend + control plane baseline
+- See [brief.v3.md](./brief.v3.md) for the operational web maturity delta
+- See [brief.v4.md](./brief.v4.md) for the project authoring + pipeline execution baseline
+- See [brief.v5.md](./brief.v5.md) for the workspace coordination + evidence inspection baseline
+- See [brief.v6.md](./brief.v6.md) for the runtime operations + metadata persistence baseline
+- See [brief.v7.md](./brief.v7.md) for the governance + collaboration baseline
+- See [brief.v8.md](./brief.v8.md) for the visual design uplift baseline
+- See [brief.v9.md](./brief.v9.md) for the database-backed identity + navigation baseline
+- See [brief.v10.md](./brief.v10.md) for the storage + pgvector memory indexing baseline
+- See [brief.v11.md](./brief.v11.md) for the lightweight responsive UX + memory search + simple storage actions baseline
+- See [brief.v12.md](./brief.v12.md) for the auth-first, project-grouped, lighter navigation baseline
+- See [brief.v13.md](./brief.v13.md) for the structured data, account management, approval governance, and dedicated project-intake baseline
+- See [brief.v14.md](./brief.v14.md) for approval intelligence, brief diff review, stricter version gates, and detailed version pages
+- See [brief.v15.md](./brief.v15.md) for stronger project intake, stack taxonomy, naming guidance, and project management clarity
+- See [brief.v16.md](./brief.v16.md) for realtime execution evidence, testing visibility, runtime delivery proof, and read-only project inspection
+- See [brief.v17.md](./brief.v17.md) for performance tuning, Redis-backed read caching, and broader pagination/filtering across operational lists
+- See [brief.v18.md](./brief.v18.md) for brief-first project intake, descending history ordering, paginated brief/version surfaces, and usable project code inspection
+- See [brief.v19.md](./brief.v19.md) for dashboard simplification, tabbed project detail, approval detail pages, and condensed AI analysis by default
+
+## Current State
+Project ini saat ini sudah berada pada baseline `v19`, yaitu:
+- `AI-Agent runtime core` dari v1 tetap dipakai
+- ditambah `web frontend`
+- ditambah `lightweight control plane`
+- ditambah `browser-level operability`
+- ditambah `search/filter usability`
+- ditambah `artifact explorer`
+- ditambah `version restore from UI`
+- ditambah `richer run detail evidence`
+- ditambah `login/session baseline`
+- ditambah `create project from web`
+- ditambah `brief studio untuk create/update/compare/run`
+- ditambah `run retry/cancel basics`
+- ditambah `audit trail`
+- ditambah `workspace operations page`
+- ditambah `existing project registration`
+- ditambah `artifact detail preview`
+- ditambah `version compare surface`
+- ditambah `Postgres-backed metadata mirror`
+- ditambah `filesystem + metadata hybrid model`
+- ditambah `runtime sync posture dan health surface`
+- ditambah `runtime summary untuk current / blocked / next work`
+- ditambah `Docker stack` dengan service `postgres`
+- ditambah multilayer testing untuk web, control plane, integration/E2E suite, dan Docker smoke
+- ditambah `RBAC ringan`
+- ditambah `brief lifecycle draft / published / executed / superseded`
+- ditambah `activity inbox`
+- ditambah `publish brief gate` sebelum run
+- ditambah governance metadata yang ikut disimpan di metadata DB layer
+- ditambah `richer design tokens`
+- ditambah `command-style global search surface`
+- ditambah `more expressive status colors and cards`
+- ditambah `stronger dynamic operator dashboard and run detail presentation`
+- ditambah `dedicated login page`
+- ditambah `Postgres-backed operator session requirement`
+- ditambah `sidebar redesign` yang lebih product-grade
+- ditambah `object storage mirror` untuk artifact dan snapshot metadata
+- ditambah `pgvector-backed memory index` untuk brief dan project memory search
+- ditambah `storage health surface` untuk database, filesystem, dan object storage
+- ditambah local stack `MinIO + pgvector PostgreSQL` sebagai arah runtime storage final
+- ditambah route-level dan section-level loading state untuk membuat dashboard terasa lebih responsif
+- ditambah `memory search UI` yang memakai backend memory index yang sudah ada
+- ditambah download action sederhana untuk artifact dan snapshot version
+- ditambah restore flow yang lebih jelas, termasuk fallback archive restore saat snapshot lokal tidak tersedia
+- ditambah visibility execution mode ringan untuk menjaga alur `process` vs `docker` tetap mudah dipahami
+- ditambah `login-first entry` dengan redirect ke `/login` saat session belum ada
+- ditambah dashboard yang lebih `project-first` agar informasi tidak tercampur
+- ditambah wizard create project dengan pilihan capability AI-Agent
+- ditambah sidebar light yang lebih simple dan inline loading surface yang tidak terasa seperti buka page baru
+- ditambah `account management page` yang membaca identity, role, approval load, dan audit dari metadata DB
+- ditambah `formal brief lifecycle` untuk `draft`, `ready_for_review`, `approved`, dan `published`
+- ditambah `approval inspection` yang bisa membuka konteks project, brief, version, dan preview brief
+- ditambah `Postgres + Redis` health surface yang lebih tegas untuk control-plane runtime
+- ditambah `sequential brief versioning` dan brief immutability untuk brief non-draft
+- ditambah dedicated `create project` hierarchy guidance sebelum pipeline dijalankan
+- ditambah catalog stack/category yang bisa mengingat input baru dari penggunaan nyata
+- ditambah `approval detail panel` dengan checklist review, brief preview, brief diff, dan linked evidence
+- ditambah `version detail page` dengan brief, approvals, runs, artifacts, testing status, dan promotion gate
+- ditambah `version filtering and pagination` agar ledger tetap mudah dibaca saat history membesar
+- ditambah `promotion gate evaluation` supaya lifecycle version lebih jelas sebelum dianggap siap
+- ditambah wording dan action version yang lebih jelas untuk review dan download snapshot
+- ditambah `structured project intake` dengan workspace, stack/platform taxonomy, naming guidance, dan richer expected artifact capture
+- ditambah `project readiness state` dan `capability catalog` agar project management surface lebih jelas sebelum run pertama
+- ditambah project management cards yang menonjolkan owner, reviewer, stack, goal, readiness, capability scope, dan intake summary
+- ditambah `testing status` yang ikut muncul di run detail sebagai delivery evidence
+- ditambah `project-type runtime evidence` untuk web URL, backend ports, APK output, dan CLI bundle path
+- ditambah `read-only project structure and file view` untuk stable project inspection langsung dari web
+- ditambah layout run detail yang lebih lega antara control surface dan phase ladder
+- ditambah `Redis-backed read caching` untuk dashboard, workspace, projects, runs, approvals, artifacts, dan versions
+- ditambah pagination/filter expansion untuk `approvals`, `artifacts`, dan `runs`
+- ditambah read path yang lebih ringan agar control-plane web terasa lebih responsif saat data mulai membesar
+- ditambah `master brief -> AI analysis -> create project draft` flow agar operator tidak perlu mengisi form metadata yang panjang
+- ditambah AI recommendation sebelum project dibuat, termasuk stack, category, output, capability scope, dan open questions
+- ditambah pagination untuk `Project version history` dan `Brief studio / Available briefs`
+- ditambah sorting terbaru di atas untuk version, brief, dan artifact surfaces
+- ditambah tree project yang bisa expand / collapse dan file preview read-only yang benar-benar bisa dipakai untuk melihat isi kode
+- ditambah dashboard yang lebih ringan dan fokus ke project, approvals, active runs, dan health summary
+- ditambah project detail bertab agar overview, briefs, versions, runs, artifacts, code, dan audit tidak bercampur
+- ditambah dedicated approval detail page agar review context tidak menumpuk di list card
+- ditambah AI intake analysis yang tetap lengkap tapi tidak membuka seluruh requirement matrix secara default
+
+## What To Use Next
+- jika ingin melihat baseline core sebelum web layer, gunakan `brief/brief.v1.md`
+- jika ingin melihat baseline web + control plane sebelum penguatan operasional, gunakan `brief/brief.v2.md`
+- jika ingin melihat baseline operasional sebelum authoring flow, gunakan `brief/brief.v3.md`
+- jika ingin melihat baseline authoring flow sebelum workspace expansion, gunakan `brief/brief.v4.md`
+- jika ingin melihat baseline sebelum persistence + health posture, gunakan `brief/brief.v5.md`
+- jika ingin melihat baseline sebelum governance flow, gunakan `brief/brief.v6.md`
+- jika ingin melihat baseline sebelum visual uplift, gunakan `brief/brief.v7.md`
+- jika ingin melihat baseline sebelum DB-backed identity + navigation refresh, gunakan `brief/brief.v8.md`
+- jika ingin melihat baseline sebelum storage/runtime layering, gunakan `brief/brief.v9.md`
+- jika ingin melihat baseline sebelum responsive UX delta, gunakan `brief/brief.v10.md`
+- jika ingin melihat baseline sebelum auth-first project grouping, gunakan `brief/brief.v11.md`
+- jika ingin melihat baseline sebelum governance/data foundation, gunakan `brief/brief.v12.md`
+- jika ingin melihat baseline sebelum approval intelligence and version detail, gunakan `brief/brief.v13.md`
+- jika ingin melihat baseline sebelum project intake intelligence dan taxonomy strengthening, gunakan `brief/brief.v14.md`
+- jika ingin melihat baseline sebelum runtime evidence dan code inspection, gunakan `brief/brief.v15.md`
+- jika ingin melihat baseline sebelum performance/cache/pagination refinement, gunakan `brief/brief.v16.md`
+- jika ingin melihat baseline sebelum brief-first intake dan history refinement, gunakan `brief/brief.v17.md`
+- jika ingin melihat baseline sebelum penyederhanaan UX ini, gunakan `brief/brief.v18.md`
+- jika ingin melihat baseline aktif yang sudah ada sekarang, gunakan `brief/brief.v19.md`
+- langkah berikutnya setelah ini harus dimulai dari gap baru di atas `v19`, bukan mengulang scope yang sudah selesai

@@ -1,0 +1,9 @@
+{
+  "projectId": "ai-agent-web",
+  "name": "AI-Agent Web Frontend",
+  "category": "Web Platform",
+  "stackId": "web-nextjs",
+  "summary": "Docker-backed operator dashboard and control plane for AI-Agent.",
+  "owner": "Runtime Core",
+  "createdAt": "2026-05-07T00:00:00+00:00"
+}

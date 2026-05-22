@@ -1,0 +1,27 @@
+[
+  {
+    "id": "web-nextjs",
+    "label": "Web / Next.js",
+    "category": "Web Platform"
+  },
+  {
+    "id": "backend-fastapi",
+    "label": "Backend / FastAPI",
+    "category": "Backend Platform"
+  },
+  {
+    "id": "android-kotlin-compose",
+    "label": "Android / Kotlin Compose",
+    "category": "Android App"
+  },
+  {
+    "id": "kotlin-cli",
+    "label": "CLI / Kotlin",
+    "category": "CLI Tooling"
+  },
+  {
+    "id": "other",
+    "label": "Other / Manual input",
+    "category": "Other"
+  }
+]

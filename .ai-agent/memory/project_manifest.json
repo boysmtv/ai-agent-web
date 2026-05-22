@@ -1,0 +1,1318 @@
+{
+  "project_name": "ai-agent-web",
+  "project_root": "/workspace/project/web/ai-agent-web",
+  "final_project_root": "/workspace/project/web/ai-agent-web/final",
+  "problem_file": "/workspace/project/web/ai-agent-web/brief/brief.md",
+  "problem_statement": " AI-Agent Web Frontend",
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "Tailwind CSS"
+  ],
+  "stack_id": "web-nextjs",
+  "template_id": "web-nextjs",
+  "platform": "web",
+  "domain": "web",
+  "project_type": "web",
+  "build_commands": [
+    "npm install --no-fund --no-audit",
+    "npm run build"
+  ],
+  "run_commands": [
+    "npm run dev"
+  ],
+  "features": [
+    "api-client",
+    "app-router",
+    "barchartone",
+    "calendar",
+    "charttab",
+    "componentcard",
+    "countrymap",
+    "defaultmodal",
+    "delete",
+    "demographiccard",
+    "ecommercemetrics",
+    "form",
+    "forminmodal",
+    "fullscreenmodal",
+    "gridshape",
+    "linechartone",
+    "main.py",
+    "modalbasedalerts",
+    "monthlysaleschart",
+    "monthlytarget",
+    "pagebreadcrumb",
+    "recentorders",
+    "run",
+    "signinform",
+    "signupform",
+    "start",
+    "state",
+    "statisticschart",
+    "themetogglebutton",
+    "themetogglertwo",
+    "ui",
+    "verticallycenteredmodal"
+  ],
+  "packages": [],
+  "languages": [
+    "javascript",
+    "python",
+    "typescript"
+  ],
+  "entrypoints": [
+    "final/control-plane/app/main.py"
+  ],
+  "final_status": "registered",
+  "mode": "external_service",
+  "updated_at": "2026-05-11T10:23:15.279096+00:00",
+  "source_fingerprint": {
+    "updated_at": "2026-05-11T10:23:15.324992+00:00",
+    "file_count": 226,
+    "digest": "491866e6be3bbc67bdaf704cc5e6633c5ba74241e5ee29b0c8e675c5775bef53",
+    "files": [
+      {
+        "path": ".ai-agent/memory/api_contracts.json",
+        "hash": "caa25ca1777cd0ba3dc8c3c9e2fcc4196c42d6d7abed7183fa1d7137935bf8b9",
+        "size_bytes": 73
+      },
+      {
+        "path": ".ai-agent/memory/architecture_map.json",
+        "hash": "55561c400916feacbb29d8ae132d96c460aaea0e5eb68e873ea941b66ef79950",
+        "size_bytes": 579
+      },
+      {
+        "path": ".ai-agent/memory/change_log.json",
+        "hash": "1667ebc9b17999b2407f3c15f930aebe7332985df8c749abfc0c67bbfcadbf2e",
+        "size_bytes": 22455
+      },
+      {
+        "path": ".ai-agent/memory/engineering_guidance.json",
+        "hash": "e6594d6abe365bb7214b46551b8248e64258540dfca90a716b80ce8d8aefbddc",
+        "size_bytes": 12720
+      },
+      {
+        "path": ".ai-agent/memory/feature_catalog.json",
+        "hash": "75fcd02fde634e205d4aa94730bb2ade24cf8d0c9d07e9a6742de3a4b270cb0d",
+        "size_bytes": 702
+      },
+      {
+        "path": ".ai-agent/memory/flow_map.json",
+        "hash": "bedc5771286af3a8b415f455b65e3dd0e864a8d1cbac0a9929a19603de3a18a8",
+        "size_bytes": 25741
+      },
+      {
+        "path": ".ai-agent/memory/project_manifest.json",
+        "hash": "ea1a7d7109f1cc2b1edab7dd2512c47d66e1d223feccac17f7e1d13f848f7f8d",
+        "size_bytes": 49218
+      },
+      {
+        "path": ".ai-agent/memory/symbol_index.json",
+        "hash": "4942badb0c3c4d0e350ef9b5c06c61c985dd2cdd190550de8cfc2c7a60435433",
+        "size_bytes": 61682
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/.eslintrc.json",
+        "hash": "1589a15e55fbebc6519c95d91d8f0a090618f20dc78e479858b9c27552484961",
+        "size_bytes": 40
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/README.md",
+        "hash": "3808e9248c9d65423413657f1435a4649f13b30d69d1c299e350336ac981fe36",
+        "size_bytes": 7093
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/jsvectormap.d.ts",
+        "hash": "01246ecd3f7e894e90097f152a25da2de0e95affac2d1bdf1f83e7cd7257bf31",
+        "size_bytes": 93
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/next.config.ts",
+        "hash": "779051d4d4882272243b700e96d371fbba89d1c7bea657286531c94ae8ce7d08",
+        "size_bytes": 414
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/package-lock.json",
+        "hash": "236e28480bac037426f91f64a47630304c23617b2afe9cf419a299a7633e797c",
+        "size_bytes": 319853
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/package.json",
+        "hash": "33eb60065efc6e05698eb558ddd77d8ba0002c94bfe58230bdd735093b2df6b4",
+        "size_bytes": 1657
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/postcss.config.js",
+        "hash": "323d21314f4ee8f2a44c196b2a0cfc87b98144ac5eae429c1749dd5a4da9da1f",
+        "size_bytes": 72
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/prettier.config.js",
+        "hash": "ed2c28d91c7eccddaf5af4af0f261469fcb035986c7a3a29b46f00fad7f16b77",
+        "size_bytes": 66
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(chart)/bar-chart/page.tsx",
+        "hash": "d42d8df1e758a6c8216fe3419def678796aa33398e677a4f85bc59e0e482ab38",
+        "size_bytes": 739
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(chart)/line-chart/page.tsx",
+        "hash": "0b782ae8e7eb3d7b052325f95a79b54e62fe9ebc2b8073843de7544647102cdc",
+        "size_bytes": 751
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(forms)/form-elements/page.tsx",
+        "hash": "7962c3771ff64dba7a5e37e5ca748bff8d533bf7d381fc797600ea6d2e82062b",
+        "size_bytes": 1701
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(tables)/basic-tables/page.tsx",
+        "hash": "19664a06bc1ea1f1839993a3b1c2056c479496a5c075f2941fc2e5deb4bf3411",
+        "size_bytes": 768
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/blank/page.tsx",
+        "hash": "004b8cc313ed15741b3adabb0108e89efee666523a2e850f4bf21991b415d9a4",
+        "size_bytes": 1089
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/calendar/page.tsx",
+        "hash": "5935fe997fd5ee810949836e2f31b1b869299dca8f42b12c1819a57913dd947b",
+        "size_bytes": 552
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/profile/page.tsx",
+        "hash": "cd1707f843ef1757b2b5015343e1881e8f3a6b4dcc0378af6759f4371a7918a7",
+        "size_bytes": 959
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/alerts/page.tsx",
+        "hash": "cf02b7d11bae802c277e5c3bb450db277304ca5b44393a20622c39119f07765c",
+        "size_bytes": 2661
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/avatars/page.tsx",
+        "hash": "4696e321add96aa932e31b66901d0c7bece69732fbd1752056f85032fb5d5ffd",
+        "size_bytes": 4218
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/badge/page.tsx",
+        "hash": "1316aefa851bf8fd624256c964f835a7f8497c57e6be3f67ab4b38bb7bb10e4f",
+        "size_bytes": 8795
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/buttons/page.tsx",
+        "hash": "ab136a6c4d733e222a1ff1e3397eb6dd46579b27211987daadcde35ef1b20925",
+        "size_bytes": 3231
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/images/page.tsx",
+        "hash": "1e9a870be55a35b00ec2984199d346c5585c6254398facc81621b611be43cff9",
+        "size_bytes": 1151
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/modals/page.tsx",
+        "hash": "ebc736a669ba1aa024500ba7d1a4c46c82e4443fe26a2baff41a5f319e0d0016",
+        "size_bytes": 1119
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/videos/page.tsx",
+        "hash": "ffe71f9f35382d07d235f570d08e2e3099ae2ff9b7ccf348dab9048c4a7d50f2",
+        "size_bytes": 557
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/layout.tsx",
+        "hash": "207302064f6543628c4a97a01f078e233acc6a23925f2d8fc58d188fc816039d",
+        "size_bytes": 1041
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/page.tsx",
+        "hash": "1ccd5c7ab19b52f7b1e58aab16be6abad80b003aa480c81bf4a5a434bcc9f7de",
+        "size_bytes": 1288
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(auth)/layout.tsx",
+        "hash": "26d3df4fa5833fc601c0f792fcd56caa4ea04936a5ecad353e0f28f6a20f148c",
+        "size_bytes": 1631
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(auth)/signin/page.tsx",
+        "hash": "9e72d11b19b9e4657dc5051447a6e77f9f843f8a9088f9773c17370b2d2ff4ee",
+        "size_bytes": 339
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(auth)/signup/page.tsx",
+        "hash": "b695fca607b8ed80eaedaa494822882a72fde2047cc1cb6ebdf5c738483d8647",
+        "size_bytes": 359
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(error-pages)/error-404/page.tsx",
+        "hash": "3fd6ac4e060fa2733ef03d5817ba54ceeb45ecfda6aaea8fb34bb1960c251e87",
+        "size_bytes": 1950
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/layout.tsx",
+        "hash": "ce15a65b78fddb5b8860f3ccb5f40248a02565af65f714797847a75a94b55ac4",
+        "size_bytes": 131
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/layout.tsx",
+        "hash": "6c212570f6e19340598a3a7de99475e715905c4568e2e277298e720dd7f288ac",
+        "size_bytes": 606
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/app/not-found.tsx",
+        "hash": "26d0d6fd7038687cc41f1e78b6ca7e4e3255b48a7794e40bf78e7ab5617604fe",
+        "size_bytes": 1691
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignInForm.tsx",
+        "hash": "547ab4c161e49dcdcb0fe5cd1aadf22bb51096074b6a7768c394cb88faa64368",
+        "size_bytes": 7397
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignUpForm.tsx",
+        "hash": "8a2f38b66d0aee38384fd64d86a97f621e7cf505c1164cef9f6dd5c9d7cd31a8",
+        "size_bytes": 8876
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/calendar/Calendar.tsx",
+        "hash": "3a8582438f1856d944d94187411ea67e93dd91ae67ccf8beb50fbec81b0f5583",
+        "size_bytes": 10948
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/charts/bar/BarChartOne.tsx",
+        "hash": "dc561bb4079e2585c6f030e88b4b6fc7be2d01d458e816d9eb169ceac603f278",
+        "size_bytes": 2011
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/charts/line/LineChartOne.tsx",
+        "hash": "8732425af7aab934fefe826096b4d7ddc22d948ce6d8749f9798c2383718ec19",
+        "size_bytes": 2969
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ChartTab.tsx",
+        "hash": "3b4bae9445559c47e47af9502e08d6c213fecf15860373c2a962ceb73c2ed12d",
+        "size_bytes": 1398
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ComponentCard.tsx",
+        "hash": "3ae985199b045877b547889b129ea203dcd21056b3684fcf04f41848ffe1846e",
+        "size_bytes": 1010
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/GridShape.tsx",
+        "hash": "49b4a7cee16815764c78a26f09186c32e20a15ce0b2b7b0442597df94eca9f68",
+        "size_bytes": 618
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/PageBreadCrumb.tsx",
+        "hash": "3ab557bcf5bd001383c906e17fa1c2e821037bef5177b805fb68a318870777a2",
+        "size_bytes": 1417
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ThemeToggleButton.tsx",
+        "hash": "365092c71ee6ed52d045fd63af828d3f987cb93784d5da90c53d5aea35f4dc70",
+        "size_bytes": 4467
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ThemeTogglerTwo.tsx",
+        "hash": "1819249a92b9f172c9650d0b7c812ca72b55a80ee42ba6066cd0c001bb9a4884",
+        "size_bytes": 4301
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/CountryMap.tsx",
+        "hash": "fa61f61f647b2b0c16b8bb2a55d8ba7d50e0c0602eecbda5e71c26e4532131f6",
+        "size_bytes": 2882
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/DemographicCard.tsx",
+        "hash": "6cf3206026d741f3113e111610569113c903b59fc873c56014d01b322f869ac7",
+        "size_bytes": 5000
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/EcommerceMetrics.tsx",
+        "hash": "0e42eed7685e2569ac79829bb3a404b5254e0d74d4b73790b64644fcb677089a",
+        "size_bytes": 2057
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/MonthlySalesChart.tsx",
+        "hash": "59812f0040a148afee74d14ec631f2a9194ae2ae0cffcd1d17fa0583c8ccc744",
+        "size_bytes": 3767
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/MonthlyTarget.tsx",
+        "hash": "61af997224106ad2f52453674809a35dee59f0dedf737334f79dacdf825fa753",
+        "size_bytes": 8097
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/RecentOrders.tsx",
+        "hash": "994bd2d2e7a5d91af31befaeb7f34c4dc25347d62506b6ffbdc112487794ef7a",
+        "size_bytes": 7789
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/StatisticsChart.tsx",
+        "hash": "8d590d9089a43b8266851d21d733e97a460cba1160f97556cda54f8a47b6a798",
+        "size_bytes": 5409
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/DefaultModal.tsx",
+        "hash": "db24576651e60a5f099c04ae181cac20cad406cd89575c358da62eefee9a5297",
+        "size_bytes": 1869
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/FormInModal.tsx",
+        "hash": "962f38608fa58abb8fdd287f8a1e31fca5c274e795b329b9ffd24de34c78c691",
+        "size_bytes": 2230
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/FullScreenModal.tsx",
+        "hash": "fc3815ca5ec8eee15308542d7798e1d246929a97fc65abd8cf5fbd91a594be15",
+        "size_bytes": 2670
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/ModalBasedAlerts.tsx",
+        "hash": "bdd22fd7772c17fb0befb7c2c3c319cfddf32bfc8746fc3f86368986fbc562c7",
+        "size_bytes": 15466
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/VerticallyCenteredModal.tsx",
+        "hash": "9079a47eef0aeb7d246fc040b360db03b77671d8b152e717d8a7616db8ad9824",
+        "size_bytes": 1548
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/Form.tsx",
+        "hash": "2da66c73fd72ee1da5a496cddfc34517290d9c6c765fa259dfab992febaba20b",
+        "size_bytes": 543
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/Label.tsx",
+        "hash": "cccfe6220e1ec7b1c983f1d25c2228d80d8e70b93882792e6fbed4ad198e982b",
+        "size_bytes": 614
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/MultiSelect.tsx",
+        "hash": "b89375053e5aceb108ba015dada8071785d4c674257f940c2d1eeb93902f6bba",
+        "size_bytes": 6922
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/Select.tsx",
+        "hash": "bc8408b6cc0e3f1971efe9fc3c6b69ef32a34e950c96721cbdbbc5fee9c6f747",
+        "size_bytes": 1788
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/date-picker.tsx",
+        "hash": "2513302e66af06cff181d037cef7d5cb0b29f85ce62e4ca026a3109dba8ec9ed",
+        "size_bytes": 1718
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/CheckboxComponents.tsx",
+        "hash": "fe543bfaa69715b6b76c241a5e2023a8bfcaaef71003eb3ddb4f6f52ca972119",
+        "size_bytes": 1208
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/DefaultInputs.tsx",
+        "hash": "4b312e4f7f936b912db2833000b6d41e7bb000d367d83bc7b99a3c2db01b1729",
+        "size_bytes": 4179
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/DropZone.tsx",
+        "hash": "830e5751196cf9cb97b72db53248c9ce1823c7ea9bae566cf0887e53ee1a203c",
+        "size_bytes": 3535
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/FileInputExample.tsx",
+        "hash": "eccd7cf330abdff054acbf41c3a0baf23365d1bbd04a3c8b04d287c4ea64b211",
+        "size_bytes": 625
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/InputGroup.tsx",
+        "hash": "93f04e0c43ece8dac415a52b6fdbff7c6caccaef2f106839f4559af3b69e0ba7",
+        "size_bytes": 1695
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/InputStates.tsx",
+        "hash": "d9ba97c16b33341d128e3f37f97c9e0a6e5b6567b257624a3a47676722be0913",
+        "size_bytes": 1943
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/RadioButtons.tsx",
+        "hash": "295cee5efb314e585849d0a46a7f9b1a3dec214b3ea3bbf90a0d29776d5c3d12",
+        "size_bytes": 1159
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/SelectInputs.tsx",
+        "hash": "0754cb7e6aa3e0b82b0eb14ee69ce73597ddfb5340c85e73be855a2addf0a68c",
+        "size_bytes": 1930
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/TextAreaInput.tsx",
+        "hash": "a5e568fe0e5dfebbafb094a6e13757ed5a9bc100630bcd569487715a2f0cc2c5",
+        "size_bytes": 1139
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/ToggleSwitch.tsx",
+        "hash": "f0f4b15fdb513bf573f94666f604b857f4709851ec2f6191b9052649cc754c31",
+        "size_bytes": 1146
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/group-input/PhoneInput.tsx",
+        "hash": "4935e2d2d9a911d3e89352b693e5d3c99cec64acfc3055b8c460bb969115d75c",
+        "size_bytes": 4965
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/Checkbox.tsx",
+        "hash": "aa294c4b9be352e5908a27d4614d03a6299d471b3faffc3c770e55dbd655e20b",
+        "size_bytes": 2268
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/FileInput.tsx",
+        "hash": "82eb0a3558918b1f14d78644edcf82905374ee55cf7a882d92ab4f0913c14cc8",
+        "size_bytes": 1021
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/InputField.tsx",
+        "hash": "9695bbb03fdf2eb63e5c425b6b6253a6de8a612fbcbee3b215ed78079320318b",
+        "size_bytes": 2472
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/Radio.tsx",
+        "hash": "9f53fe73e8a13a8ccce58618d02c5367e453c4c57c5c3d80f5a2b65b42b1a9ba",
+        "size_bytes": 1809
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/RadioSm.tsx",
+        "hash": "df3c615d26660d5ad70a9b5262621652ccae0d24025291e3efa7a538b5272a1c",
+        "size_bytes": 1611
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/TextArea.tsx",
+        "hash": "a62d29e1eebfdb332e73c5e5c7a57122eb3c64112838da6260a590c622807ff8",
+        "size_bytes": 2151
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/switch/Switch.tsx",
+        "hash": "f10114feb084ab0bd6baaeead529974e765fab5986ea9a16fcce70af9dd64a44",
+        "size_bytes": 2049
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/header/NotificationDropdown.tsx",
+        "hash": "6dfb889dc7d0c72a394b6afb5579aa76c5fe72e8dc5fa79c1bb7f3adc1ce42e8",
+        "size_bytes": 17893
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/header/UserDropdown.tsx",
+        "hash": "edfb12e416256e6ec9d0b7a1d77bcee56de50852f2821576b10f50d54c48b8cb",
+        "size_bytes": 10817
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/tables/BasicTableOne.tsx",
+        "hash": "47bb37bd4ee38d5c8d549613475ab9ee000f74f217d77c36c29b69ed19b9d433",
+        "size_bytes": 6863
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/tables/Pagination.tsx",
+        "hash": "38436e48331bf3a2386db07e831a2db91946f366b79e97a8c6e1c9bfdd67a08e",
+        "size_bytes": 2043
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/alert/Alert.tsx",
+        "hash": "1983b2cfe1752e64f735c992c71480b3153e4018d47e5b1f757baf1f1c402a87",
+        "size_bytes": 6746
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/avatar/Avatar.tsx",
+        "hash": "a77556be7af294445b30482a0af1ff2e6eda4d274a8039a9ca6f8be476daccaf",
+        "size_bytes": 1616
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/avatar/AvatarText.tsx",
+        "hash": "1e2fc03ca59b42ab8d3a333111d673caf0a9eaa2f8221a4960c1f6cfc015827e",
+        "size_bytes": 1167
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/badge/Badge.tsx",
+        "hash": "a0ed4bc0c6771e792f18fd50cff624f52c870a7164c36d1dc3d6ea58795b7c99",
+        "size_bytes": 2478
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/button/Button.tsx",
+        "hash": "5175ece13c75470e06c21db1cda4dbc3340aafc30773f6f89e8fa43c2c048cdd",
+        "size_bytes": 1597
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/dropdown/Dropdown.tsx",
+        "hash": "c35ea4f85b5b25e76506ae726575fcfac44a543da7b875310dbe23531eed60f7",
+        "size_bytes": 1094
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/dropdown/DropdownItem.tsx",
+        "hash": "04b5411d2160be6aea22bbcd41d1957dc582a44e95b52b98b1d1da7840b4214e",
+        "size_bytes": 1059
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/images/ResponsiveImage.tsx",
+        "hash": "4e6903269dde95e6c894d453511c95dfe96c6c1c9e282a6241834fbe01ab6a76",
+        "size_bytes": 443
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/images/ThreeColumnImageGrid.tsx",
+        "hash": "2fba8cf6bbc00aeda75168dc9e94864768f172e98d0ce78fd785f332017c7c68",
+        "size_bytes": 965
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/images/TwoColumnImageGrid.tsx",
+        "hash": "7529a47b356d76003749f6f1933365c62d35b35f8c607c8c985eb1f088f5eca0",
+        "size_bytes": 697
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/modal/index.tsx",
+        "hash": "c762cfd3538706b4aa0f93ffb2b5ed168d95d9330a02d131a76ad6a358ebe68a",
+        "size_bytes": 3128
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/table/index.tsx",
+        "hash": "09a52b010268681d2a18b9aac64c23be98dd9f72d2e3e313d916fd0b51b6f4db",
+        "size_bytes": 1811
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/video/VideosExample.tsx",
+        "hash": "d3ea93624107788445028aa06c481a56bde5806c73691a8a5aa548a14e522b70",
+        "size_bytes": 996
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/video/YouTubeEmbed.tsx",
+        "hash": "5679e573c88e7194b7007d268d2545470d4e12f7d1d07b737a1e22e632df5f63",
+        "size_bytes": 951
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/user-profile/UserAddressCard.tsx",
+        "hash": "53b3e315186035e6670477aac0bdfac28f83a964b5764a75ac61b6ba6e9c3ec1",
+        "size_bytes": 5670
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/user-profile/UserInfoCard.tsx",
+        "hash": "db911250cfe64216d850aa66867dfaa96b19cf19f72979c2bbd1ebb8e42c8444",
+        "size_bytes": 7673
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/user-profile/UserMetaCard.tsx",
+        "hash": "9780f884f4f49e42002dcaa2b27cff805e96061616afc6af796241bf12436715",
+        "size_bytes": 13904
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/FourIsToThree.tsx",
+        "hash": "9339efe2dac1783cd41303e4cc222d089fcb59285d7b484f82ff4cda755f5565",
+        "size_bytes": 463
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/OneIsToOne.tsx",
+        "hash": "8b4f99e0291501d81ece59c7fec7791cdb802d7778f41858fdd519471a368d86",
+        "size_bytes": 463
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/SixteenIsToNine.tsx",
+        "hash": "a89e67080cf13fba43fec10bd99ffb54b96b3f93a154b2b3fe2742a262ca798e",
+        "size_bytes": 465
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/TwentyOneIsToNine.tsx",
+        "hash": "2d1dfb89234e1dcf5714dcd3c8b1b4860acc8bf92a0f982df3515a227a5d83cf",
+        "size_bytes": 468
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/context/SidebarContext.tsx",
+        "hash": "a0b0a156cd3ef91fff13cd1fd3fd925877c11cd493e7333bd08faeb0004b24ee",
+        "size_bytes": 2196
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/context/ThemeContext.tsx",
+        "hash": "41b814650628fef1631909b2fbe12457ada3e1bf4a69fec568d717609c81d6e6",
+        "size_bytes": 1523
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/hooks/useGoBack.ts",
+        "hash": "8a7276a4ab7ce79d348d18039e5e84a3322a05c9219de489d7e789dc3a7b0c09",
+        "size_bytes": 357
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/hooks/useModal.ts",
+        "hash": "50c64e1334bbf10f9ac895c3f3168ff9358d8605391d6cc0af26f6f02f577baf",
+        "size_bytes": 434
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/icons/index.tsx",
+        "hash": "96958edf685af15522c179082ed4933e7ee59b1cfd17f05be5e420c75071294b",
+        "size_bytes": 2954
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/AppHeader.tsx",
+        "hash": "7241cdbc41ccdf61a5826805acb59f6ac9387fc3dd48e31d52e59823657ce220",
+        "size_bytes": 8832
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/AppSidebar.tsx",
+        "hash": "e2458ea1b297607c85ebf4836716705168c1084aa2bf21811ab6c536ef7f5cd2",
+        "size_bytes": 11886
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/Backdrop.tsx",
+        "hash": "3adde1d15dd502444f010735e7d2b1a8ab8f5ca2dafc00e5a18e8a6a71f9e913",
+        "size_bytes": 375
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/SidebarWidget.tsx",
+        "hash": "802dd193152bfb2d681f19588f3965b0abc2bf9c81201c6fb8a8af03ba966c75",
+        "size_bytes": 800
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/src/svg.d.ts",
+        "hash": "9ad8cbce7550992e1bf368e04872442065418bd3ba8dfedc5b8fce734f4fda1e",
+        "size_bytes": 232
+      },
+      {
+        "path": "brief/assets/free-nextjs-admin-dashboard/tsconfig.json",
+        "hash": "55134881a23efd2a1f9266d2d0752731ff9c40d0e867136cd8863ea679560a09",
+        "size_bytes": 702
+      },
+      {
+        "path": "brief/brief.md",
+        "hash": "1955f2e0e0f07e18a8802a062bdb3c9c26ef95f5f846fd723f459f55a68ede32",
+        "size_bytes": 10285
+      },
+      {
+        "path": "brief/brief.v1.md",
+        "hash": "14821204b8f0feddfdd80921fe365bcce5ce0156f195e51dea7fd9b9d09315b8",
+        "size_bytes": 3096
+      },
+      {
+        "path": "brief/brief.v10.md",
+        "hash": "d91d7b89163e02cc5bd6bfec5f39957493f538e9e94d72a931b26528cc12df37",
+        "size_bytes": 2899
+      },
+      {
+        "path": "brief/brief.v11.md",
+        "hash": "e206870c47e76ab2fead0c9515ac4fe6b9224f2fbb6d61e707c9f82d24c1177c",
+        "size_bytes": 3874
+      },
+      {
+        "path": "brief/brief.v12.md",
+        "hash": "d41e78ae10e7d35132dbf9082494baeccd5f2f1d900db1e9471c9c3ef6d6409f",
+        "size_bytes": 4761
+      },
+      {
+        "path": "brief/brief.v13.md",
+        "hash": "9950aa9fc75dd6860c6853fe9bfb8a0092c07a0f23b7debc486324ae9bd7bd70",
+        "size_bytes": 5182
+      },
+      {
+        "path": "brief/brief.v14.md",
+        "hash": "380a76338dbb37836f7cb88031fc8fa835f39fe2ddc0558fbcbbaa763c4b417c",
+        "size_bytes": 2779
+      },
+      {
+        "path": "brief/brief.v15.md",
+        "hash": "0159ef7b2f085f9a55b7dfd58453b4a39a89a0bc92323834f59a67eb4155c9ca",
+        "size_bytes": 2974
+      },
+      {
+        "path": "brief/brief.v16.md",
+        "hash": "0c844e2a7dc3979f03dc01ad4e324b03fa6f5a012f52faa7b42d30db82d4c34c",
+        "size_bytes": 2402
+      },
+      {
+        "path": "brief/brief.v17.md",
+        "hash": "4222c76bac45b63f219dfa3171369f2382ed3abd1a5f7120f4bb6e30f261a757",
+        "size_bytes": 2287
+      },
+      {
+        "path": "brief/brief.v18.md",
+        "hash": "2fd72ffbac8488a73107e7720486949bd7cdd95ebfd07854c50b0dee95540677",
+        "size_bytes": 1876
+      },
+      {
+        "path": "brief/brief.v19.md",
+        "hash": "d9b590f02a62a529fcc2159a3e38c424e64fb84a9c989138ff178ffc8295afea",
+        "size_bytes": 1425
+      },
+      {
+        "path": "brief/brief.v2.md",
+        "hash": "9c95931992d12484dcf9b1d70f29259cf6d6897667fc917ec64b38293cbf04c5",
+        "size_bytes": 3801
+      },
+      {
+        "path": "brief/brief.v3.md",
+        "hash": "d590a46e2dd6fec830f564bec60401ec2775924807463fe1377d6ad4cb42cccb",
+        "size_bytes": 3722
+      },
+      {
+        "path": "brief/brief.v4.md",
+        "hash": "d2e46a40b4036213c96285d6e4b3656c6da5c8f7afb1eebaf2b1b3f47db012d0",
+        "size_bytes": 8099
+      },
+      {
+        "path": "brief/brief.v5.md",
+        "hash": "d87d0ccd1610d9b84ed5103170fa8b7a9f21791f96d269128bf9826f3757b4b8",
+        "size_bytes": 2663
+      },
+      {
+        "path": "brief/brief.v6.md",
+        "hash": "1ac8c5a05717cab17bc6a16544efd045da46e921a8dc12d3af4bf73ecf792346",
+        "size_bytes": 5530
+      },
+      {
+        "path": "brief/brief.v7.md",
+        "hash": "f631a2404e6f6886b449e793479eac3d37ff8d834102a8b44e57d6bf446e9687",
+        "size_bytes": 2633
+      },
+      {
+        "path": "brief/brief.v8.md",
+        "hash": "49c999ba2f5749f95db46afeaf85d5a2a15aef9aa84dfe1e7b7392b2eba7d433",
+        "size_bytes": 3175
+      },
+      {
+        "path": "brief/brief.v9.md",
+        "hash": "4386d1cffd724d7ffa746804db2b1821fec7cb045cf70aca99e35bb74414a681",
+        "size_bytes": 2858
+      },
+      {
+        "path": "final/README.md",
+        "hash": "43da9b3e0333737e15d47f7391b69ca065f68a66865095a43f15f82bcca15021",
+        "size_bytes": 7063
+      },
+      {
+        "path": "final/app/_components/account-manager.tsx",
+        "hash": "59a2d32305ba19cf9736b74bec6fb72f14c6128861618e89e99c8cb4f5e163c6",
+        "size_bytes": 7259
+      },
+      {
+        "path": "final/app/_components/app-shell.tsx",
+        "hash": "7811ce7522618494cbb5bf1adbf56122056bb329eceb857c9aafa2ec7f3ff252",
+        "size_bytes": 3704
+      },
+      {
+        "path": "final/app/_components/approval-queue.tsx",
+        "hash": "cdbb9b0a446aaeeccafb52d4681b5dc36cb01fc6128b1ecbc99eb038671e150f",
+        "size_bytes": 8250
+      },
+      {
+        "path": "final/app/_components/artifact-browser.tsx",
+        "hash": "8939fda07f7ef0f3d65846c0405a1705e2145f13eea22b61142f856458e8d68d",
+        "size_bytes": 5453
+      },
+      {
+        "path": "final/app/_components/audit-trail.tsx",
+        "hash": "1c0486d1f8dda94b86ee634d0158b70b23b315f1563cdd30b45ee8c23a9bfef1",
+        "size_bytes": 1992
+      },
+      {
+        "path": "final/app/_components/brief-studio.tsx",
+        "hash": "f5e2da3d26ddfb16cf2d90996de119fe5f805115869522447050257524cb4af5",
+        "size_bytes": 16677
+      },
+      {
+        "path": "final/app/_components/launch-workflow-panel.tsx",
+        "hash": "b39574ee2401f9742fa698b867c80cd60508945e192cf9a03b77c3dfb46ce04b",
+        "size_bytes": 4583
+      },
+      {
+        "path": "final/app/_components/login-panel.tsx",
+        "hash": "b8f1e5b32a827d3099c0bdd16a8619d08526d3b154f5f397461d529bfe676d44",
+        "size_bytes": 2852
+      },
+      {
+        "path": "final/app/_components/logout-button.tsx",
+        "hash": "e2dd95ed4a18cf9380506aba024bcf59f03964aded05c50b088ad612bc925a2e",
+        "size_bytes": 919
+      },
+      {
+        "path": "final/app/_components/memory-browser.tsx",
+        "hash": "5e6a40e3bb13d3042407e4c562485ca7de589e465f90c2fb06a678d71479293e",
+        "size_bytes": 1691
+      },
+      {
+        "path": "final/app/_components/memory-search-panel.tsx",
+        "hash": "f902c08f270980e4a7eb0685489e55137eccadcfc753ae2ec3347014ad2af6e9",
+        "size_bytes": 3208
+      },
+      {
+        "path": "final/app/_components/page-loading.tsx",
+        "hash": "ef4573ac26e635601a2d7b74b6dc01082f5f6e2e8af3770f1aee812fac25df06",
+        "size_bytes": 844
+      },
+      {
+        "path": "final/app/_components/project-bootstrap.tsx",
+        "hash": "c7dd461af6d783a8c3ce07b1b43088857dc950783c416f33ffed2a94ebcbc53b",
+        "size_bytes": 6891
+      },
+      {
+        "path": "final/app/_components/project-create-form.tsx",
+        "hash": "a8188b2009d00f5293a26d483bb401a9180736547d056bcf938ee6303c24d931",
+        "size_bytes": 17098
+      },
+      {
+        "path": "final/app/_components/project-detail-surface.tsx",
+        "hash": "a7dfd2c15c57a6415bfcef6d150af671564b72659a52cda43929324d18384a09",
+        "size_bytes": 35924
+      },
+      {
+        "path": "final/app/_components/project-memory-controls.tsx",
+        "hash": "6b5278a014290be3bf9f7821f8c82664559d4fefa69136e517e9057acf960724",
+        "size_bytes": 6063
+      },
+      {
+        "path": "final/app/_components/project-register-form.tsx",
+        "hash": "9b428a75ff69931eee26c985939c19dce6f16a7a283477a1d626353c3fda23b2",
+        "size_bytes": 4069
+      },
+      {
+        "path": "final/app/_components/project-run-panel.tsx",
+        "hash": "b327688a3d38463c000627aab86ce21e520d2cedfbab7d8011a094a3c682f8ed",
+        "size_bytes": 8629
+      },
+      {
+        "path": "final/app/_components/project-structure-viewer.tsx",
+        "hash": "f6c98502a12f79ac05f2392509b1868669ef569a109904dde9f60125345c82a8",
+        "size_bytes": 10068
+      },
+      {
+        "path": "final/app/_components/project-version-history.tsx",
+        "hash": "fe71765317eb87148e17cbde16f63f224cdbd013018eb2addb5e85f3d650a87e",
+        "size_bytes": 2598
+      },
+      {
+        "path": "final/app/_components/projects-browser.tsx",
+        "hash": "0232ea70ba75bf40f312abeb72c2b45e4a9cac5a71bf11e9bb83e3485a172505",
+        "size_bytes": 6385
+      },
+      {
+        "path": "final/app/_components/run-control-panel.tsx",
+        "hash": "d2b57bad996f224a656409203ca8b2567645545d7bffdbb4c13e0e4ac13e6863",
+        "size_bytes": 5457
+      },
+      {
+        "path": "final/app/_components/run-live-view.tsx",
+        "hash": "43463211881a85fe9fe31d4cd0f0655d6f62635383b53054fa7dd68068df46b4",
+        "size_bytes": 13574
+      },
+      {
+        "path": "final/app/_components/runs-browser.tsx",
+        "hash": "da6fef9270123449f40244ec2bf26632bbbba4abff84a8bd885309152305f377",
+        "size_bytes": 6565
+      },
+      {
+        "path": "final/app/_components/session-indicator.tsx",
+        "hash": "300f23906058aae6909b6b6440783340aa3e47fb5af2bd0a8dfc28b78de8bcef",
+        "size_bytes": 1743
+      },
+      {
+        "path": "final/app/_components/sidebar-nav-link.tsx",
+        "hash": "8ed010179a5f67b406594b0da59887bead8a6780efe016a7e7a004b42dd9bd26",
+        "size_bytes": 2058
+      },
+      {
+        "path": "final/app/_components/ui.tsx",
+        "hash": "eb0afb999135f87589073270aa086ce4bffdea3689bcb4e5b8f2b2d40524d385",
+        "size_bytes": 7942
+      },
+      {
+        "path": "final/app/_components/version-compare-panel.tsx",
+        "hash": "7640efb68537b736f6a79d7e9379c9ba3270bf8a845ef247b21d5b6593ab70bb",
+        "size_bytes": 5812
+      },
+      {
+        "path": "final/app/_components/version-ledger.tsx",
+        "hash": "e3a0b7dba7bc352937a4a80b03144e923e1b6e8450eb0818314174d469462005",
+        "size_bytes": 7747
+      },
+      {
+        "path": "final/app/_data/platform.ts",
+        "hash": "da182e5dfc7ef5bb6ed6caf2aa12121f5c70aab26c1bea52db7fc665a1f2b7b1",
+        "size_bytes": 9759
+      },
+      {
+        "path": "final/app/_lib/control-plane.ts",
+        "hash": "e522a855a5a0b99c052fe90ceacad8d6f2dcbdfaf2eb7c7ed819e3176f842959",
+        "size_bytes": 23759
+      },
+      {
+        "path": "final/app/_lib/session.ts",
+        "hash": "4ff07ddc87f92a2b25574332b74fd7e2f804e252329547500b26d50a4504c4d5",
+        "size_bytes": 1912
+      },
+      {
+        "path": "final/app/account/page.tsx",
+        "hash": "8c5883694a581c52f39880073183c32c5614fb6233467c4d57d9941d5409c082",
+        "size_bytes": 6556
+      },
+      {
+        "path": "final/app/api/[...path]/route.ts",
+        "hash": "668b63c1997132c6ee46e8493e12da68369a1b9410aba11be6a6abff43a86428",
+        "size_bytes": 2711
+      },
+      {
+        "path": "final/app/approvals/[approvalId]/page.tsx",
+        "hash": "277d08912fdf2e90d655dc4c312f2656f5924de7e8287f977b2265bf3aa0786c",
+        "size_bytes": 8998
+      },
+      {
+        "path": "final/app/approvals/page.tsx",
+        "hash": "446f52a2fa4c28afbaf8ac4ea350e2dd9f84b9aa08ae2ed90b4f61a5d2dc1a9b",
+        "size_bytes": 867
+      },
+      {
+        "path": "final/app/artifacts/[artifactId]/page.tsx",
+        "hash": "49f2af5fdd13b63d9f0fd867310577e01b33cb56fe3875f8f53969c7566ca810",
+        "size_bytes": 3276
+      },
+      {
+        "path": "final/app/artifacts/page.tsx",
+        "hash": "355b3a6bff66e5fd71e39a4c8bbf12c2f7ccbd5c7e830aef6d894a6fdcb43c77",
+        "size_bytes": 1006
+      },
+      {
+        "path": "final/app/layout.tsx",
+        "hash": "d3f3e88c554070cbba4181dca1e47aab89c722a937b53f494d6268476a5ab66f",
+        "size_bytes": 444
+      },
+      {
+        "path": "final/app/login/page.tsx",
+        "hash": "08330b26fa01ee02c208f115e9f510b4bacea172938509f09e48d060abf9c92f",
+        "size_bytes": 3287
+      },
+      {
+        "path": "final/app/memory/page.tsx",
+        "hash": "e10e1ff4411aacd92e16d23452ff115b0480b6914d965c368dacdd9c479e7e59",
+        "size_bytes": 1414
+      },
+      {
+        "path": "final/app/page.tsx",
+        "hash": "eb752b62443e17faff25b0ac96d5142b9f9f0a7b658e45ce83b38f57be6072c5",
+        "size_bytes": 10471
+      },
+      {
+        "path": "final/app/projects/[projectId]/page.tsx",
+        "hash": "cad44b0664da91b533ce7c4e4c0b6d3598c14103ecf550070bec8e9dff684889",
+        "size_bytes": 1729
+      },
+      {
+        "path": "final/app/projects/new/page.tsx",
+        "hash": "4ba5564a6a4bfd3c1a84584bea84543b707d84032874774ac76241df99bf3251",
+        "size_bytes": 3571
+      },
+      {
+        "path": "final/app/projects/page.tsx",
+        "hash": "c55ab2ab6e1a95dce98f5d3556b620bb19164ad08373a04439e3627861c504f9",
+        "size_bytes": 2489
+      },
+      {
+        "path": "final/app/runs/[runId]/page.tsx",
+        "hash": "d12b922da8d0b42a73517b75ea7a656a28a4f446519b1b5c9047145440647aba",
+        "size_bytes": 2141
+      },
+      {
+        "path": "final/app/runs/page.tsx",
+        "hash": "c5a5d80a75f26a51b3f655b2a3a63d68ac534bce1623f7c5eb1d38f9b2ea70f8",
+        "size_bytes": 1582
+      },
+      {
+        "path": "final/app/settings/page.tsx",
+        "hash": "a78bc7900d9505fb3955d410733927d26ff99c18e5a72e8767b3ec8a2e911c32",
+        "size_bytes": 2148
+      },
+      {
+        "path": "final/app/versions/[projectId]/[version]/page.tsx",
+        "hash": "623738c78be295e7c45d2a6e484ef2db4f8e4e8efc0bae928f805d875491b97e",
+        "size_bytes": 11059
+      },
+      {
+        "path": "final/app/versions/page.tsx",
+        "hash": "867fd9057d1c176e9d70cb981a13761e25fc080cb249d374ca5fd68c0f7b5e7e",
+        "size_bytes": 1287
+      },
+      {
+        "path": "final/app/workspace/page.tsx",
+        "hash": "21605db08d77f3c466e190aec04303d5cf59a36777b637389ba55dbbc0d0a683",
+        "size_bytes": 6980
+      },
+      {
+        "path": "final/control-plane/app/main.py",
+        "hash": "061d9a1aec6916f9eb7d0cb0e2d00699bfb58f4f1998b9e4eaf4b7b49866d374",
+        "size_bytes": 297902
+      },
+      {
+        "path": "final/control-plane/data/approval_actions.json",
+        "hash": "4d74a32614b82ec7cddc6ef5f35ddc2f126794c9a338dcdb173b8c9f6e555150",
+        "size_bytes": 1298
+      },
+      {
+        "path": "final/control-plane/data/approvals.json",
+        "hash": "c32dde332f3f6bc99385557b800b17b5b3e35d7cca8eec5ef150d1f730307391",
+        "size_bytes": 4363
+      },
+      {
+        "path": "final/control-plane/data/audit.json",
+        "hash": "8f2faf83482feb711f0c74eb403675576e9f244badc3e20d52f802d79978c953",
+        "size_bytes": 11005
+      },
+      {
+        "path": "final/control-plane/data/brief_registry.json",
+        "hash": "3cf7f8942d053c824481ed4c2790b08cc27cee7507b9101fb22adea5b9a16143",
+        "size_bytes": 3034
+      },
+      {
+        "path": "final/control-plane/data/brief_status_history.json",
+        "hash": "e61c988960b5aad2235dfbba20e46cd3e02475b5984e10cab83f767e4c9234fe",
+        "size_bytes": 6302
+      },
+      {
+        "path": "final/control-plane/data/category_catalog.json",
+        "hash": "1a0d5019b4c19f927d5ed98ab6e9d79b38816577fec584d8217d66c6d97051bd",
+        "size_bytes": 126
+      },
+      {
+        "path": "final/control-plane/data/notifications.json",
+        "hash": "e65cbbf2f241abfbf87d4af9e9f3b821406c4b55c2c4c4a937b872c4e374f100",
+        "size_bytes": 8008
+      },
+      {
+        "path": "final/control-plane/data/object_registry.json",
+        "hash": "8c287f061402a8c723fe3a15ca17590b687c30a9d38fe925afb65c42444c76be",
+        "size_bytes": 40890
+      },
+      {
+        "path": "final/control-plane/data/runs/web-run-01c8eed3.json",
+        "hash": "adfa93988a06bf2b4d5eed680e4d066a18e935b7d19a6bbb10a4ea4471724fd7",
+        "size_bytes": 591
+      },
+      {
+        "path": "final/control-plane/data/runs/web-run-740999f1.json",
+        "hash": "d45fb13995afe6c38aec22a8c1627d91feb66aca32c0de5be09f30d45c35d229",
+        "size_bytes": 591
+      },
+      {
+        "path": "final/control-plane/data/session.json",
+        "hash": "17e7f776b4cce4d514342d25d5ad5e642c85a5dc91000b13847f9b94706d93cf",
+        "size_bytes": 171
+      },
+      {
+        "path": "final/control-plane/data/stack_catalog.json",
+        "hash": "b827c2774648e97c4d7058ce1d7c9d4f0bc66a65799d40e39d967ff0681ad08c",
+        "size_bytes": 500
+      },
+      {
+        "path": "final/control-plane/e2e-data/approvals.json",
+        "hash": "00728a5111a594a0e8d8253d349fcd2d2275f20c6bf20f181da85ab85e9f404e",
+        "size_bytes": 1118
+      },
+      {
+        "path": "final/control-plane/e2e-data/audit.json",
+        "hash": "de1ca05da77122d2a0b8e3164984651c0eb8c77f36b1039ee736c38c3d74d7b6",
+        "size_bytes": 1147
+      },
+      {
+        "path": "final/control-plane/e2e-data/notifications.json",
+        "hash": "c61d642f04fce7f005fb1b3b09170410d5ae42d9b6868c26114349dc4d84c9cf",
+        "size_bytes": 649
+      },
+      {
+        "path": "final/control-plane/e2e-data/runs/web-run-475da368.json",
+        "hash": "743a4adb78b0c5260415dcffa8b84e9137567b3303796f1798e288ef667ad3e4",
+        "size_bytes": 588
+      },
+      {
+        "path": "final/control-plane/e2e-data/session.json",
+        "hash": "6ff98812bfc92842519a124a5c80a75f7639898c25e17f3720f665c629e737bd",
+        "size_bytes": 171
+      },
+      {
+        "path": "final/control-plane/e2e-data/stack_catalog.json",
+        "hash": "b827c2774648e97c4d7058ce1d7c9d4f0bc66a65799d40e39d967ff0681ad08c",
+        "size_bytes": 500
+      },
+      {
+        "path": "final/control-plane/requirements.txt",
+        "hash": "14d67cfb46b5a0c7507d4fc4e27c6394da218ada2151af93507afe3e40870c46",
+        "size_bytes": 82
+      },
+      {
+        "path": "final/docker-compose.yml",
+        "hash": "70c027f0a976f80500130bab4bc985ca5cf1ab2bc8f5b532391097f43c39682e",
+        "size_bytes": 1963
+      },
+      {
+        "path": "final/next-env.d.ts",
+        "hash": "9dd9d642cdb87d4d5b3173217e0c45429b3e47a6f5cf5fb0ead6c644ec5fed01",
+        "size_bytes": 228
+      },
+      {
+        "path": "final/next.config.js",
+        "hash": "f01114a5fdbb0cc205164f94f5854f041e9c9bbb51f36f8a56950ce8e4ce34dd",
+        "size_bytes": 144
+      },
+      {
+        "path": "final/package-lock.json",
+        "hash": "c25dd160238e7eaf419c6a664e0906ffb0e4e7bde169ba4d89ffce6125673458",
+        "size_bytes": 56876
+      },
+      {
+        "path": "final/package.json",
+        "hash": "53392cda638302c2f60bcd56b77e46cce6cb6aa02e94a4409d8b0083396e6a11",
+        "size_bytes": 691
+      },
+      {
+        "path": "final/playwright.config.ts",
+        "hash": "c7970a6e9d9359ad6f32d55e2b4327ccd088cf1e1464965965ad0fd9654ebeb9",
+        "size_bytes": 1843
+      },
+      {
+        "path": "final/postcss.config.js",
+        "hash": "c3275e0c1ab2639ab056915eac2a806b997a7879c31edce8898ec443a4823a06",
+        "size_bytes": 81
+      },
+      {
+        "path": "final/scripts/run_e2e.py",
+        "hash": "fa760a1bc9838a6c44d3bd18daf1399896cc442350a6d00f69b016dd560d8fdd",
+        "size_bytes": 3654
+      },
+      {
+        "path": "final/styles/placeholder.txt",
+        "hash": "dc79fa8d98254e5007ee87c6210bd98e58b22340bf21791ae103b84f3a857f11",
+        "size_bytes": 74
+      },
+      {
+        "path": "final/tailwind.config.ts",
+        "hash": "44c2a71f9e0fe96d74e80adbf69ac2fd5c6c97aff681939bc07ccf29005c6da4",
+        "size_bytes": 177
+      },
+      {
+        "path": "final/test-results/.last-run.json",
+        "hash": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903",
+        "size_bytes": 45
+      },
+      {
+        "path": "final/tests/e2e/dashboard.spec.ts",
+        "hash": "ae6dc4bf354fb868094c01d1ef5ad6319b1853f33d023c57cecdba46e8a006f3",
+        "size_bytes": 9609
+      },
+      {
+        "path": "final/tsconfig.json",
+        "hash": "934625e0c9935f1ae049ce3de36552f0c00201d00a270cced8f6ce33fcdf20e5",
+        "size_bytes": 598
+      }
+    ]
+  },
+  "project_intelligence": {
+    "code_health": {
+      "health_signals": [
+        "tests-present"
+      ],
+      "file_count": 94,
+      "score": 55
+    },
+    "drift": {
+      "contract_system_present": false,
+      "workflow_system_present": false,
+      "rules_system_present": false,
+      "drift_risks": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    },
+    "hotspots": [
+      {
+        "file": "control-plane/app/main.py",
+        "reason": "high import fan-out (29)",
+        "severity": "high"
+      },
+      {
+        "file": "scripts/run_e2e.py",
+        "reason": "high import fan-out (8)",
+        "severity": "medium"
+      },
+      {
+        "file": "main.py",
+        "reason": "large implementation surface (297902 bytes, 6390 lines)",
+        "severity": "high"
+      }
+    ],
+    "blast_radius": [
+      {
+        "target": "__future__",
+        "dependency_influence": 2,
+        "change_risk": "medium",
+        "size_signal": 0
+      },
+      {
+        "target": "os",
+        "dependency_influence": 2,
+        "change_risk": "medium",
+        "size_signal": 0
+      },
+      {
+        "target": "socket",
+        "dependency_influence": 2,
+        "change_risk": "medium",
+        "size_signal": 0
+      },
+      {
+        "target": "subprocess",
+        "dependency_influence": 2,
+        "change_risk": "medium",
+        "size_signal": 0
+      },
+      {
+        "target": "sys",
+        "dependency_influence": 2,
+        "change_risk": "medium",
+        "size_signal": 0
+      },
+      {
+        "target": "asyncio",
+        "dependency_influence": 1,
+        "change_risk": "medium",
+        "size_signal": 0
+      },
+      {
+        "target": "base64",
+        "dependency_influence": 1,
+        "change_risk": "medium",
+        "size_signal": 0
+      },
+      {
+        "target": "dataclasses",
+        "dependency_influence": 1,
+        "change_risk": "medium",
+        "size_signal": 0
+      }
+    ],
+    "refactor_candidates": [
+      {
+        "target": "control-plane/app/main.py",
+        "priority": "high",
+        "recommendation": "Extract smaller collaborators and clarify ownership boundaries.",
+        "reason": "high import fan-out (29)"
+      },
+      {
+        "target": "scripts/run_e2e.py",
+        "priority": "medium",
+        "recommendation": "Extract smaller collaborators and clarify ownership boundaries.",
+        "reason": "high import fan-out (8)"
+      },
+      {
+        "target": "main.py",
+        "priority": "high",
+        "recommendation": "Extract smaller collaborators and clarify ownership boundaries.",
+        "reason": "large implementation surface (297902 bytes, 6390 lines)"
+      }
+    ]
+  },
+  "registration": {
+    "source": "web_control_plane_refresh",
+    "actor": "Platform Owner",
+    "recorded_at": "2026-05-11T10:23:15.325114+00:00"
+  }
+}

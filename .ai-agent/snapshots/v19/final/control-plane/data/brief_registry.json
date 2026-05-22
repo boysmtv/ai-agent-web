@@ -1,0 +1,90 @@
+[
+  {
+    "id": "atm-delivery-smoke-smoke-moydatp4:brief.md",
+    "name": "brief.md",
+    "status": "draft",
+    "createdAt": "2026-05-09T13:16:22.217640+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4",
+    "updatedAt": "2026-05-09T13:16:22.217648+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "",
+    "targetVersion": "v1"
+  },
+  {
+    "id": "atm-delivery-smoke-smoke-moydatp4:brief.v2.md",
+    "name": "brief.v2.md",
+    "status": "published",
+    "createdAt": "2026-05-09T13:16:23.540361+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4",
+    "updatedAt": "2026-05-09T13:16:27.523277+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "2026-05-09T13:16:27.523288+00:00",
+    "targetVersion": "v2"
+  },
+  {
+    "id": "atm-delivery-smoke-smoke-moydqcyk:brief.md",
+    "name": "brief.md",
+    "status": "draft",
+    "createdAt": "2026-05-09T13:28:28.323582+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "updatedAt": "2026-05-09T13:28:28.323588+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "",
+    "targetVersion": "v1"
+  },
+  {
+    "id": "atm-delivery-smoke-smoke-moydqcyk:brief.v2.md",
+    "name": "brief.v2.md",
+    "status": "published",
+    "createdAt": "2026-05-09T13:28:29.733368+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "updatedAt": "2026-05-09T13:28:34.860505+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "2026-05-09T13:28:34.860510+00:00",
+    "targetVersion": "v2"
+  },
+  {
+    "id": "atm-discussion-smoke-smoke-moydatp4:brief.md",
+    "name": "brief.md",
+    "status": "draft",
+    "createdAt": "2026-05-09T13:16:16.649355+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4",
+    "updatedAt": "2026-05-09T13:16:16.649364+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "",
+    "targetVersion": "v1"
+  },
+  {
+    "id": "atm-discussion-smoke-smoke-moydatp4:brief.v2.md",
+    "name": "brief.v2.md",
+    "status": "published",
+    "createdAt": "2026-05-09T13:16:17.882461+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4",
+    "updatedAt": "2026-05-09T13:16:21.247303+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "2026-05-09T13:16:21.247311+00:00",
+    "targetVersion": "v2"
+  },
+  {
+    "id": "atm-discussion-smoke-smoke-moydqcyk:brief.md",
+    "name": "brief.md",
+    "status": "draft",
+    "createdAt": "2026-05-09T13:28:21.350762+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk",
+    "updatedAt": "2026-05-09T13:28:21.350769+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "",
+    "targetVersion": "v1"
+  },
+  {
+    "id": "atm-discussion-smoke-smoke-moydqcyk:brief.v2.md",
+    "name": "brief.v2.md",
+    "status": "published",
+    "createdAt": "2026-05-09T13:28:22.795042+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk",
+    "updatedAt": "2026-05-09T13:28:27.292197+00:00",
+    "updatedBy": "Platform Owner",
+    "publishedAt": "2026-05-09T13:28:27.292202+00:00",
+    "targetVersion": "v2"
+  }
+]

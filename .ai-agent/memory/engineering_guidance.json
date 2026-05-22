@@ -1,0 +1,375 @@
+{
+  "updated_at": "2026-05-11T10:23:15.279043+00:00",
+  "project_root": "/workspace/project/web/ai-agent-web",
+  "final_project_root": "/workspace/project/web/ai-agent-web/final",
+  "dominant_language": "typescript",
+  "dominant_platform": "web",
+  "languages": [
+    {
+      "language": "javascript",
+      "file_count": 4,
+      "modeling_guidance": "Prefer structured modules, explicit object maps, and framework conventions instead of free-form string branching.",
+      "localization_guidance": "Keep user-facing copy behind a resource, catalog, or message boundary suitable for the platform.",
+      "configuration_guidance": "Use the platform's standard configuration and environment layering instead of ad-hoc constants.",
+      "documentation_topics": [
+        "Modern JavaScript modules guide",
+        "Framework routing and state management conventions",
+        "Testing patterns for frontend and Node surfaces",
+        "Web accessibility and responsive UI guidance",
+        "HTTP API contract and browser performance guidance",
+        "Node.js runtime and package management guidance",
+        "Next.js App Router and data fetching guidance",
+        "Python dependency and virtual environment guidance",
+        "Compose service, volume, and environment guidance",
+        "Docker image and runtime configuration guidance"
+      ],
+      "next_checks": [
+        "Confirm new javascript changes follow idiomatic modeling and naming conventions.",
+        "Review javascript test layout and update the closest existing test surface first.",
+        "Check whether the platform has a first-class localization or resource mechanism before adding new user-facing copy.",
+        "Check whether the framework has a canonical way to model commands, routes, requests, or screens before inventing a custom pattern."
+      ]
+    },
+    {
+      "language": "python",
+      "file_count": 2,
+      "modeling_guidance": "Prefer dataclasses, typed models, modules, and explicit registries over implicit dict or string protocols.",
+      "localization_guidance": "Centralize UI or CLI copy in message helpers or translation catalogs rather than scattering literals.",
+      "configuration_guidance": "Use the platform's standard configuration and environment layering instead of ad-hoc constants.",
+      "documentation_topics": [
+        "Python language reference",
+        "Python typing and dataclass patterns",
+        "Pytest and packaging practices",
+        "Web accessibility and responsive UI guidance",
+        "HTTP API contract and browser performance guidance",
+        "Node.js runtime and package management guidance",
+        "Next.js App Router and data fetching guidance",
+        "Python dependency and virtual environment guidance",
+        "Compose service, volume, and environment guidance",
+        "Docker image and runtime configuration guidance"
+      ],
+      "next_checks": [
+        "Confirm new python changes follow idiomatic modeling and naming conventions.",
+        "Review python test layout and update the closest existing test surface first.",
+        "Check whether the platform has a first-class localization or resource mechanism before adding new user-facing copy.",
+        "Check whether the framework has a canonical way to model commands, routes, requests, or screens before inventing a custom pattern."
+      ]
+    },
+    {
+      "language": "typescript",
+      "file_count": 161,
+      "modeling_guidance": "Prefer discriminated unions, typed DTOs, schema validation, and framework-native routing conventions.",
+      "localization_guidance": "Keep user-facing copy behind a resource, catalog, or message boundary suitable for the platform.",
+      "configuration_guidance": "Use the platform's standard configuration and environment layering instead of ad-hoc constants.",
+      "documentation_topics": [
+        "TypeScript handbook",
+        "TypeScript unions, enums, and type narrowing",
+        "Framework routing and server/client component conventions",
+        "Web accessibility and responsive UI guidance",
+        "HTTP API contract and browser performance guidance",
+        "Node.js runtime and package management guidance",
+        "Next.js App Router and data fetching guidance",
+        "Python dependency and virtual environment guidance",
+        "Compose service, volume, and environment guidance",
+        "Docker image and runtime configuration guidance"
+      ],
+      "next_checks": [
+        "Confirm new typescript changes follow idiomatic modeling and naming conventions.",
+        "Review typescript test layout and update the closest existing test surface first.",
+        "Check whether the platform has a first-class localization or resource mechanism before adding new user-facing copy.",
+        "Check whether the framework has a canonical way to model commands, routes, requests, or screens before inventing a custom pattern."
+      ]
+    }
+  ],
+  "platforms": [
+    "web",
+    "web"
+  ],
+  "framework_hints": [
+    "node",
+    "nextjs",
+    "pip",
+    "docker-compose",
+    "docker"
+  ],
+  "documentation_topics": [
+    "Modern JavaScript modules guide",
+    "Framework routing and state management conventions",
+    "Testing patterns for frontend and Node surfaces",
+    "Web accessibility and responsive UI guidance",
+    "HTTP API contract and browser performance guidance",
+    "Node.js runtime and package management guidance",
+    "Next.js App Router and data fetching guidance",
+    "Python dependency and virtual environment guidance",
+    "Compose service, volume, and environment guidance",
+    "Docker image and runtime configuration guidance",
+    "Python language reference",
+    "Python typing and dataclass patterns",
+    "Pytest and packaging practices",
+    "TypeScript handbook",
+    "TypeScript unions, enums, and type narrowing",
+    "Framework routing and server/client component conventions"
+  ],
+  "next_checks": [
+    "Confirm new javascript changes follow idiomatic modeling and naming conventions.",
+    "Review javascript test layout and update the closest existing test surface first.",
+    "Check whether the platform has a first-class localization or resource mechanism before adding new user-facing copy.",
+    "Check whether the framework has a canonical way to model commands, routes, requests, or screens before inventing a custom pattern.",
+    "Confirm new python changes follow idiomatic modeling and naming conventions.",
+    "Review python test layout and update the closest existing test surface first.",
+    "Confirm new typescript changes follow idiomatic modeling and naming conventions.",
+    "Review typescript test layout and update the closest existing test surface first.",
+    "Model commands, routes, and events with typed abstractions native to the language/platform.",
+    "Externalize user-facing copy, status text, and errors behind a localization/resource strategy.",
+    "Keep configuration, secrets, and environment handling aligned with the platform's standard settings model.",
+    "Verify tests and docs cover the latest feature flow before promoting the next brief version.",
+    "Only promote a new brief version after the final output is runnable, tested, and safe to review or roll back.",
+    "Preserve the last known-good active version when a newer brief version still has unresolved gaps.",
+    "Do not create the next brief version until the current project version is fully implemented and has no open gaps.",
+    "If a brief still has gaps, close them in the same brief version instead of pushing them into a newer brief."
+  ],
+  "active_goals": [
+    "api-client",
+    "app-router",
+    "barchartone",
+    "calendar",
+    "charttab",
+    "componentcard",
+    "countrymap",
+    "defaultmodal",
+    "delete",
+    "demographiccard",
+    "ecommercemetrics",
+    "form"
+  ],
+  "current_focus": {
+    "problem_statement": " AI-Agent Web Frontend",
+    "entrypoints": [
+      "final/control-plane/app/main.py"
+    ],
+    "contracts": [],
+    "feature_count": 32
+  },
+  "project_intelligence": {
+    "architecture": {
+      "top_level_modules": [
+        "app",
+        "control-plane",
+        "scripts",
+        "styles",
+        "test-results",
+        "tests"
+      ],
+      "signals": [
+        "module-boundary-review",
+        "template-reuse",
+        "contract-governance"
+      ]
+    },
+    "dependencies": {
+      "python_file_count": 2,
+      "sample_files": [
+        "/workspace/project/web/ai-agent-web/final/control-plane/app/main.py",
+        "/workspace/project/web/ai-agent-web/final/scripts/run_e2e.py"
+      ],
+      "imports": {
+        "control-plane/app/main.py": [
+          "__future__",
+          "asyncio",
+          "base64",
+          "dataclasses",
+          "difflib",
+          "hashlib",
+          "hmac",
+          "json",
+          "os",
+          "queue",
+          "re",
+          "secrets",
+          "socket",
+          "shutil",
+          "subprocess",
+          "sys",
+          "tarfile",
+          "threading",
+          "uuid",
+          "datetime"
+        ],
+        "scripts/run_e2e.py": [
+          "__future__",
+          "os",
+          "socket",
+          "subprocess",
+          "sys",
+          "time",
+          "urllib.request",
+          "pathlib"
+        ]
+      },
+      "fan_out_hotspots": [
+        [
+          "control-plane/app/main.py",
+          29
+        ],
+        [
+          "scripts/run_e2e.py",
+          8
+        ]
+      ]
+    },
+    "module_graph": {
+      "nodes": [
+        "app",
+        "control-plane",
+        "scripts",
+        "styles",
+        "test-results",
+        "tests"
+      ],
+      "edges": [
+        {
+          "from": "control-plane",
+          "to": "__future__"
+        },
+        {
+          "from": "control-plane",
+          "to": "asyncio"
+        },
+        {
+          "from": "control-plane",
+          "to": "base64"
+        },
+        {
+          "from": "control-plane",
+          "to": "dataclasses"
+        },
+        {
+          "from": "control-plane",
+          "to": "difflib"
+        },
+        {
+          "from": "control-plane",
+          "to": "hashlib"
+        },
+        {
+          "from": "control-plane",
+          "to": "hmac"
+        },
+        {
+          "from": "control-plane",
+          "to": "json"
+        },
+        {
+          "from": "control-plane",
+          "to": "os"
+        },
+        {
+          "from": "control-plane",
+          "to": "queue"
+        },
+        {
+          "from": "control-plane",
+          "to": "re"
+        },
+        {
+          "from": "control-plane",
+          "to": "secrets"
+        },
+        {
+          "from": "control-plane",
+          "to": "socket"
+        },
+        {
+          "from": "control-plane",
+          "to": "shutil"
+        },
+        {
+          "from": "control-plane",
+          "to": "subprocess"
+        },
+        {
+          "from": "control-plane",
+          "to": "sys"
+        },
+        {
+          "from": "control-plane",
+          "to": "tarfile"
+        },
+        {
+          "from": "control-plane",
+          "to": "threading"
+        },
+        {
+          "from": "control-plane",
+          "to": "uuid"
+        },
+        {
+          "from": "control-plane",
+          "to": "datetime"
+        },
+        {
+          "from": "scripts",
+          "to": "__future__"
+        },
+        {
+          "from": "scripts",
+          "to": "os"
+        },
+        {
+          "from": "scripts",
+          "to": "socket"
+        },
+        {
+          "from": "scripts",
+          "to": "subprocess"
+        },
+        {
+          "from": "scripts",
+          "to": "sys"
+        },
+        {
+          "from": "scripts",
+          "to": "time"
+        },
+        {
+          "from": "scripts",
+          "to": "urllib"
+        },
+        {
+          "from": "scripts",
+          "to": "pathlib"
+        }
+      ],
+      "cluster_signals": [
+        "tests"
+      ]
+    },
+    "hotspots": [
+      {
+        "file": "control-plane/app/main.py",
+        "reason": "high import fan-out (29)",
+        "severity": "high"
+      },
+      {
+        "file": "scripts/run_e2e.py",
+        "reason": "high import fan-out (8)",
+        "severity": "medium"
+      },
+      {
+        "file": "main.py",
+        "reason": "large implementation surface (297902 bytes, 6390 lines)",
+        "severity": "high"
+      }
+    ],
+    "drift": {
+      "contract_system_present": false,
+      "workflow_system_present": false,
+      "rules_system_present": false,
+      "drift_risks": [
+        "missing-contract-system",
+        "missing-workflow-system",
+        "missing-rule-system"
+      ]
+    }
+  }
+}

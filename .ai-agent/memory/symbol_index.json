@@ -1,0 +1,2784 @@
+{
+  "project_root": "/workspace/project/web/ai-agent-web",
+  "file_count": 167,
+  "files": [
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/jsvectormap.d.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/next.config.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/postcss.config.js",
+      "language": "javascript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/prettier.config.js",
+      "language": "javascript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(chart)/bar-chart/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(chart)/line-chart/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(forms)/form-elements/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/(tables)/basic-tables/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/blank/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/calendar/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(others-pages)/profile/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/alerts/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/avatars/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/badge/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/buttons/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/images/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/modals/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/(ui-elements)/videos/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/layout.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(admin)/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(auth)/layout.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(auth)/signin/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(auth)/signup/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/(error-pages)/error-404/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/(full-width-pages)/layout.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/layout.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/app/not-found.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignInForm.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/auth/SignUpForm.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/calendar/Calendar.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleDateSelect"
+        },
+        {
+          "name": "handleEventClick"
+        },
+        {
+          "name": "handleAddOrUpdateEvent"
+        },
+        {
+          "name": "resetModalFields"
+        },
+        {
+          "name": "renderEventContent"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/charts/bar/BarChartOne.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/charts/line/LineChartOne.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ChartTab.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "getButtonClass"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ComponentCard.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/GridShape.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/PageBreadCrumb.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ThemeToggleButton.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/common/ThemeTogglerTwo.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/CountryMap.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/DemographicCard.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "toggleDropdown"
+        },
+        {
+          "name": "closeDropdown"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/EcommerceMetrics.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/MonthlySalesChart.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "toggleDropdown"
+        },
+        {
+          "name": "closeDropdown"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/MonthlyTarget.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "toggleDropdown"
+        },
+        {
+          "name": "closeDropdown"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/RecentOrders.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ecommerce/StatisticsChart.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/DefaultModal.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSave"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/FormInModal.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSave"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/FullScreenModal.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSave"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/ModalBasedAlerts.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/example/ModalExample/VerticallyCenteredModal.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSave"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/Form.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/Label.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/MultiSelect.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "toggleDropdown"
+        },
+        {
+          "name": "handleSelect"
+        },
+        {
+          "name": "removeOption"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/Select.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/date-picker.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/CheckboxComponents.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/DefaultInputs.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSelectChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/DropZone.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "onDrop"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/FileInputExample.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleFileChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/InputGroup.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handlePhoneNumberChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/InputStates.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "validateEmail"
+        },
+        {
+          "name": "handleEmailChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/RadioButtons.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleRadioChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/SelectInputs.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSelectChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/TextAreaInput.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/form-elements/ToggleSwitch.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSwitchChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/group-input/PhoneInput.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleCountryChange"
+        },
+        {
+          "name": "handlePhoneNumberChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/Checkbox.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/FileInput.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/InputField.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/Radio.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/RadioSm.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/input/TextArea.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleChange"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/form/switch/Switch.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleToggle"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/header/NotificationDropdown.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "toggleDropdown"
+        },
+        {
+          "name": "closeDropdown"
+        },
+        {
+          "name": "handleClick"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/header/UserDropdown.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "toggleDropdown"
+        },
+        {
+          "name": "closeDropdown"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/tables/BasicTableOne.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/tables/Pagination.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/alert/Alert.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/avatar/Avatar.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/avatar/AvatarText.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "getColorClass"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/badge/Badge.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/button/Button.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/dropdown/Dropdown.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleClickOutside"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/dropdown/DropdownItem.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleClick"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/images/ResponsiveImage.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/images/ThreeColumnImageGrid.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/images/TwoColumnImageGrid.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/modal/index.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleEscape"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/table/index.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/video/VideosExample.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/ui/video/YouTubeEmbed.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/user-profile/UserAddressCard.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSave"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/user-profile/UserInfoCard.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSave"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/user-profile/UserMetaCard.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleSave"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/FourIsToThree.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/OneIsToOne.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/SixteenIsToNine.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/components/videos/TwentyOneIsToNine.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/context/SidebarContext.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleResize"
+        },
+        {
+          "name": "toggleSidebar"
+        },
+        {
+          "name": "toggleMobileSidebar"
+        },
+        {
+          "name": "toggleSubmenu"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/context/ThemeContext.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "toggleTheme"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/hooks/useGoBack.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "useGoBack"
+        },
+        {
+          "name": "goBack"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/hooks/useModal.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/icons/index.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/AppHeader.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "handleToggle"
+        },
+        {
+          "name": "toggleApplicationMenu"
+        },
+        {
+          "name": "handleKeyDown"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/AppSidebar.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "renderMenuItems"
+        },
+        {
+          "name": "handleSubmenuToggle"
+        }
+      ]
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/Backdrop.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/layout/SidebarWidget.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "brief/assets/free-nextjs-admin-dashboard/src/svg.d.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/_components/account-manager.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "AccountManager"
+        },
+        {
+          "name": "createAccount"
+        },
+        {
+          "name": "toggleAccount"
+        },
+        {
+          "name": "resetPassword"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/app-shell.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "isActive"
+        },
+        {
+          "name": "AppShell"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/approval-queue.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ApprovalQueue"
+        },
+        {
+          "name": "decide"
+        },
+        {
+          "name": "payload"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/artifact-browser.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ArtifactBrowser"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/audit-trail.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "AuditTrail"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/brief-studio.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "BriefStudio"
+        },
+        {
+          "name": "refreshSelected"
+        },
+        {
+          "name": "saveSelected"
+        },
+        {
+          "name": "createBrief"
+        },
+        {
+          "name": "loadDiff"
+        },
+        {
+          "name": "runSelected"
+        },
+        {
+          "name": "publishSelected"
+        },
+        {
+          "name": "submitForReview"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/launch-workflow-panel.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "LaunchWorkflowPanel"
+        },
+        {
+          "name": "onSubmit"
+        },
+        {
+          "name": "payload"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/login-panel.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "LoginPanel"
+        },
+        {
+          "name": "onSubmit"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/logout-button.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "LogoutButton"
+        },
+        {
+          "name": "onLogout"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/memory-browser.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "MemoryBrowser"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/memory-search-panel.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "MemorySearchPanel"
+        },
+        {
+          "name": "onSubmit"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/page-loading.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "PageLoading"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-bootstrap.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ProjectBootstrap"
+        },
+        {
+          "name": "load"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-create-form.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "formatRequirementLabel"
+        },
+        {
+          "name": "renderRequirementValue"
+        },
+        {
+          "name": "ProjectCreateForm"
+        },
+        {
+          "name": "runAnalysis"
+        },
+        {
+          "name": "payload"
+        },
+        {
+          "name": "createProjectFromAnalysis"
+        },
+        {
+          "name": "payload"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-detail-surface.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ProjectDetailSurface"
+        },
+        {
+          "name": "projectProfile"
+        },
+        {
+          "name": "intelligence"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-memory-controls.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ProjectMemoryControls"
+        },
+        {
+          "name": "refreshChangeSummary"
+        },
+        {
+          "name": "payload"
+        },
+        {
+          "name": "invoke"
+        },
+        {
+          "name": "payload"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-register-form.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ProjectRegisterForm"
+        },
+        {
+          "name": "onSubmit"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-run-panel.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "defaultConfigForStack"
+        },
+        {
+          "name": "ProjectRunPanel"
+        },
+        {
+          "name": "projectQueue"
+        },
+        {
+          "name": "loadRunnerHealth"
+        },
+        {
+          "name": "payload"
+        },
+        {
+          "name": "onSubmit"
+        },
+        {
+          "name": "payload"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-structure-viewer.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "nodeTone"
+        },
+        {
+          "name": "firstFilePath"
+        },
+        {
+          "name": "defaultExpandedPaths"
+        },
+        {
+          "name": "TreeNode"
+        },
+        {
+          "name": "ProjectStructureViewer"
+        },
+        {
+          "name": "payload"
+        },
+        {
+          "name": "fileLines"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/project-version-history.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ProjectVersionHistory"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/projects-browser.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "ProjectsBrowser"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/run-control-panel.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "RunControlPanel"
+        },
+        {
+          "name": "loadHealth"
+        },
+        {
+          "name": "payload"
+        },
+        {
+          "name": "invoke"
+        },
+        {
+          "name": "projectQueue"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/run-live-view.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "statusTone"
+        },
+        {
+          "name": "RunLiveView"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/runs-browser.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "RunsBrowser"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/session-indicator.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "SessionIndicator"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/sidebar-nav-link.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "SidebarNavLink"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/ui.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "Section"
+        },
+        {
+          "name": "MetricCard"
+        },
+        {
+          "name": "InfoPill"
+        },
+        {
+          "name": "InlineSpinner"
+        },
+        {
+          "name": "InlineLoading"
+        },
+        {
+          "name": "extractVersionNumber"
+        },
+        {
+          "name": "compareBriefNamesDescending"
+        },
+        {
+          "name": "compareVersionLabelsDescending"
+        },
+        {
+          "name": "PaginationControls"
+        },
+        {
+          "name": "TabLink"
+        },
+        {
+          "name": "formatJakartaDateTime"
+        },
+        {
+          "name": "toneFromStatus"
+        },
+        {
+          "name": "humanizeSystemStatus"
+        },
+        {
+          "name": "toneFromSystemStatus"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/version-compare-panel.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "VersionComparePanel"
+        },
+        {
+          "name": "compare"
+        },
+        {
+          "name": "next"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_components/version-ledger.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "VersionLedger"
+        },
+        {
+          "name": "restore"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_data/platform.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/_lib/control-plane.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "getDashboardData"
+        },
+        {
+          "name": "getWorkspace"
+        },
+        {
+          "name": "getCatalogs"
+        },
+        {
+          "name": "getAccounts"
+        },
+        {
+          "name": "getProjects"
+        },
+        {
+          "name": "getProject"
+        },
+        {
+          "name": "getRuns"
+        },
+        {
+          "name": "getRunnerHealth"
+        },
+        {
+          "name": "getRun"
+        },
+        {
+          "name": "getRunDetail"
+        },
+        {
+          "name": "getApprovals"
+        },
+        {
+          "name": "getApprovalDetail"
+        },
+        {
+          "name": "getMemoryCards"
+        },
+        {
+          "name": "getVersions"
+        },
+        {
+          "name": "getVersionDetail"
+        },
+        {
+          "name": "getArtifacts"
+        },
+        {
+          "name": "getProjectDeliveryEvidence"
+        },
+        {
+          "name": "getProjectStructure"
+        },
+        {
+          "name": "getProjectContext"
+        },
+        {
+          "name": "getProjectChangeSummary"
+        },
+        {
+          "name": "getProjectFile"
+        },
+        {
+          "name": "getArtifactDetail"
+        },
+        {
+          "name": "searchMemory"
+        },
+        {
+          "name": "getProjectBriefs"
+        },
+        {
+          "name": "getProjectBrief"
+        },
+        {
+          "name": "getProjectBriefDiff"
+        },
+        {
+          "name": "getAudit"
+        },
+        {
+          "name": "getNotifications"
+        },
+        {
+          "name": "getVersionCompare"
+        },
+        {
+          "name": "analyzeProjectIntake"
+        },
+        {
+          "name": "payload"
+        }
+      ]
+    },
+    {
+      "path": "final/app/_lib/session.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "getSession"
+        },
+        {
+          "name": "getAccount"
+        },
+        {
+          "name": "requireSession"
+        }
+      ]
+    },
+    {
+      "path": "final/app/account/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/api/[...path]/route.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "buildTargetUrl"
+        },
+        {
+          "name": "proxyRequest"
+        },
+        {
+          "name": "GET"
+        },
+        {
+          "name": "POST"
+        },
+        {
+          "name": "PUT"
+        },
+        {
+          "name": "PATCH"
+        },
+        {
+          "name": "DELETE"
+        },
+        {
+          "name": "OPTIONS"
+        }
+      ]
+    },
+    {
+      "path": "final/app/approvals/[approvalId]/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/approvals/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/artifacts/[artifactId]/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/artifacts/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/layout.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/login/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/memory/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/projects/[projectId]/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/projects/new/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/projects/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/runs/[runId]/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/runs/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/settings/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/versions/[projectId]/[version]/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/versions/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/app/workspace/page.tsx",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/control-plane/app/main.py",
+      "language": "python",
+      "package": "",
+      "classes": [
+        {
+          "name": "RunCreateRequest"
+        },
+        {
+          "name": "ApprovalDecisionRequest"
+        },
+        {
+          "name": "VersionRestoreRequest"
+        },
+        {
+          "name": "SessionLoginRequest"
+        },
+        {
+          "name": "AccountCreateRequest"
+        },
+        {
+          "name": "AccountUpdateRequest"
+        },
+        {
+          "name": "AccountPasswordRequest"
+        },
+        {
+          "name": "ProjectCreateRequest"
+        },
+        {
+          "name": "ProjectRegisterRequest"
+        },
+        {
+          "name": "BriefCreateRequest"
+        },
+        {
+          "name": "BriefUpdateRequest"
+        },
+        {
+          "name": "BriefPublishRequest"
+        },
+        {
+          "name": "BriefReviewRequest"
+        },
+        {
+          "name": "ProjectIntakeAnalyzeRequest"
+        },
+        {
+          "name": "MetadataMirror"
+        },
+        {
+          "name": "ObjectStore"
+        },
+        {
+          "name": "RedisRuntime"
+        },
+        {
+          "name": "RepoStore"
+        },
+        {
+          "name": "SandboxRunner"
+        }
+      ],
+      "functions": [
+        {
+          "name": "now_iso"
+        },
+        {
+          "name": "read_json"
+        },
+        {
+          "name": "write_json"
+        },
+        {
+          "name": "first_non_empty_line"
+        },
+        {
+          "name": "human_time"
+        },
+        {
+          "name": "slugify_name"
+        },
+        {
+          "name": "excerpt_text"
+        },
+        {
+          "name": "parse_version_number"
+        },
+        {
+          "name": "parse_brief_sequence"
+        },
+        {
+          "name": "sort_timestamp"
+        },
+        {
+          "name": "infer_primary_goal"
+        },
+        {
+          "name": "infer_project_intent"
+        },
+        {
+          "name": "recommended_project_name"
+        },
+        {
+          "name": "_keyword_present"
+        },
+        {
+          "name": "_bullet_lines"
+        },
+        {
+          "name": "_build_requirement_sections"
+        },
+        {
+          "name": "analyze_master_brief"
+        },
+        {
+          "name": "deterministic_embedding"
+        },
+        {
+          "name": "vector_literal"
+        },
+        {
+          "name": "safe_relative"
+        },
+        {
+          "name": "brief_dir"
+        },
+        {
+          "name": "ensure_brief_dir"
+        },
+        {
+          "name": "primary_brief_path"
+        },
+        {
+          "name": "iter_brief_paths"
+        },
+        {
+          "name": "resolve_brief_path"
+        },
+        {
+          "name": "previous_brief_name"
+        },
+        {
+          "name": "_urlsafe_b64encode"
+        },
+        {
+          "name": "_urlsafe_b64decode"
+        },
+        {
+          "name": "hash_password"
+        },
+        {
+          "name": "verify_password"
+        },
+        {
+          "name": "make_signed_token"
+        },
+        {
+          "name": "read_signed_token"
+        },
+        {
+          "name": "is_ignored_manifest_path"
+        },
+        {
+          "name": "read_project_catalog"
+        },
+        {
+          "name": "__init__"
+        },
+        {
+          "name": "_maybe_reconnect"
+        },
+        {
+          "name": "_connect"
+        },
+        {
+          "name": "_ensure_schema"
+        },
+        {
+          "name": "_replace_relational_scope"
+        },
+        {
+          "name": "replace_scope"
+        },
+        {
+          "name": "upsert"
+        },
+        {
+          "name": "fetch_scope"
+        },
+        {
+          "name": "fetch_one"
+        },
+        {
+          "name": "replace_memory_index"
+        },
+        {
+          "name": "search_memory_index"
+        },
+        {
+          "name": "health"
+        },
+        {
+          "name": "__init__"
+        },
+        {
+          "name": "bucket_root"
+        },
+        {
+          "name": "build_uri"
+        },
+        {
+          "name": "exists"
+        },
+        {
+          "name": "local_path"
+        },
+        {
+          "name": "_write_metadata"
+        },
+        {
+          "name": "sync_file"
+        },
+        {
+          "name": "sync_snapshot_archive"
+        },
+        {
+          "name": "sync_json_object"
+        },
+        {
+          "name": "read_json_object"
+        },
+        {
+          "name": "extract_snapshot_archive"
+        },
+        {
+          "name": "health"
+        },
+        {
+          "name": "__init__"
+        },
+        {
+          "name": "_ping"
+        },
+        {
+          "name": "_command"
+        },
+        {
+          "name": "_resp_command"
+        },
+        {
+          "name": "_read_line"
+        },
+        {
+          "name": "_read_exact"
+        },
+        {
+          "name": "_read_resp"
+        },
+        {
+          "name": "get_json"
+        },
+        {
+          "name": "set_json"
+        },
+        {
+          "name": "delete"
+        },
+        {
+          "name": "health"
+        },
+        {
+          "name": "__init__"
+        },
+        {
+          "name": "_cache_key"
+        },
+        {
+          "name": "_cached_read"
+        },
+        {
+          "name": "_invalidate_read_cache"
+        },
+        {
+          "name": "_project_meta"
+        },
+        {
+          "name": "_sync_governance_catalogs"
+        },
+        {
+          "name": "_default_operator_records"
+        },
+        {
+          "name": "_ensure_operator_catalog"
+        },
+        {
+          "name": "_operator_records"
+        },
+        {
+          "name": "_sanitize_operator"
+        },
+        {
+          "name": "list_accounts"
+        },
+        {
+          "name": "_operator_record"
+        },
+        {
+          "name": "create_account"
+        },
+        {
+          "name": "update_account"
+        },
+        {
+          "name": "set_account_password"
+        },
+        {
+          "name": "_project_catalog_records"
+        },
+        {
+          "name": "_save_project_catalog_records"
+        },
+        {
+          "name": "_stack_catalog_records"
+        },
+        {
+          "name": "_save_stack_catalog_records"
+        },
+        {
+          "name": "_category_catalog_records"
+        },
+        {
+          "name": "_save_category_catalog_records"
+        },
+        {
+          "name": "_upsert_catalog_entries"
+        },
+        {
+          "name": "_stack_label"
+        },
+        {
+          "name": "catalogs"
+        },
+        {
+          "name": "_upsert_project_catalog_entry"
+        },
+        {
+          "name": "_project_identifier"
+        },
+        {
+          "name": "_project_name"
+        },
+        {
+          "name": "_project_id_from_location"
+        },
+        {
+          "name": "_managed_project_dirs"
+        },
+        {
+          "name": "_sync_session"
+        },
+        {
+          "name": "_sync_audit"
+        },
+        {
+          "name": "_sync_approvals"
+        },
+        {
+          "name": "_sync_runs"
+        },
+        {
+          "name": "_object_registry_records"
+        },
+        {
+          "name": "_save_object_registry"
+        },
+        {
+          "name": "_snapshot_fingerprint"
+        },
+        {
+          "name": "_memory_index_records"
+        },
+        {
+          "name": "_sync_object_storage"
+        },
+        {
+          "name": "_sync_project_indexes"
+        },
+        {
+          "name": "metadata_health"
+        },
+        {
+          "name": "runtime_timeline"
+        },
+        {
+          "name": "runtime_summary"
+        },
+        {
+          "name": "sync_posture"
+        },
+        {
+          "name": "_manifest_paths"
+        },
+        {
+          "name": "_invalidate_project_cache"
+        },
+        {
+          "name": "auth_database_required"
+        },
+        {
+          "name": "_normalize_role"
+        },
+        {
+          "name": "_session_record"
+        },
+        {
+          "name": "session_record_for_auth"
+        },
+        {
+          "name": "_session_token_payload"
+        },
+        {
+          "name": "issue_session_token"
+        },
+        {
+          "name": "authenticate"
+        },
+        {
+          "name": "set_session"
+        },
+        {
+          "name": "clear_session"
+        },
+        {
+          "name": "validate_api_request"
+        },
+        {
+          "name": "current_actor"
+        },
+        {
+          "name": "current_role"
+        },
+        {
+          "name": "ensure_role"
+        },
+        {
+          "name": "account_summary"
+        },
+        {
+          "name": "_brief_registry_records"
+        },
+        {
+          "name": "_save_brief_registry"
+        },
+        {
+          "name": "_brief_status_history_records"
+        },
+        {
+          "name": "_record_brief_status_history"
+        },
+        {
+          "name": "_approval_action_records"
+        },
+        {
+          "name": "_record_approval_action"
+        },
+        {
+          "name": "_brief_registry_entry"
+        },
+        {
+          "name": "_active_version_for_project"
+        },
+        {
+          "name": "_expected_next_brief_name"
+        },
+        {
+          "name": "_assert_brief_progression_allowed"
+        },
+        {
+          "name": "_assert_editable_brief"
+        },
+        {
+          "name": "_default_brief_status"
+        },
+        {
+          "name": "_upsert_brief_registry_entry"
+        },
+        {
+          "name": "submit_brief_for_review"
+        },
+        {
+          "name": "publish_brief"
+        },
+        {
+          "name": "_notification_records"
+        },
+        {
+          "name": "record_notification"
+        },
+        {
+          "name": "notifications"
+        },
+        {
+          "name": "mark_brief_executed"
+        },
+        {
+          "name": "_audit_records"
+        },
+        {
+          "name": "record_audit"
+        },
+        {
+          "name": "_project_records"
+        },
+        {
+          "name": "_project_intake_records"
+        },
+        {
+          "name": "_project_capability_records"
+        },
+        {
+          "name": "_project_member_records"
+        },
+        {
+          "name": "_project_dir_by_id"
+        },
+        {
+          "name": "_version_records"
+        },
+        {
+          "name": "_test_result_records"
+        },
+        {
+          "name": "_memory_cards"
+        },
+        {
+          "name": "_artifact_feed"
+        },
+        {
+          "name": "_artifact_records"
+        },
+        {
+          "name": "analyze_project_intake"
+        },
+        {
+          "name": "create_project"
+        },
+        {
+          "name": "_refresh_project_intake_from_brief"
+        },
+        {
+          "name": "_import_ai_agent_core_modules"
+        },
+        {
+          "name": "_infer_registered_project_stack_id"
+        },
+        {
+          "name": "_registered_project_root"
+        },
+        {
+          "name": "_registered_project_contract"
+        },
+        {
+          "name": "_core_service_request"
+        },
+        {
+          "name": "_existing_project_service_payload"
+        },
+        {
+          "name": "_analyze_existing_project_local"
+        },
+        {
+          "name": "_existing_project_analysis"
+        },
+        {
+          "name": "register_project"
+        },
+        {
+          "name": "project_briefs"
+        },
+        {
+          "name": "project_brief"
+        },
+        {
+          "name": "create_brief"
+        },
+        {
+          "name": "update_brief"
+        },
+        {
+          "name": "brief_diff"
+        },
+        {
+          "name": "audit"
+        },
+        {
+          "name": "workspace"
+        },
+        {
+          "name": "_workspace_payload"
+        },
+        {
+          "name": "_approval_records"
+        },
+        {
+          "name": "_normalize_approval_record"
+        },
+        {
+          "name": "_approval_review_checklist"
+        },
+        {
+          "name": "_enrich_approval"
+        },
+        {
+          "name": "approval_detail"
+        },
+        {
+          "name": "record_approval"
+        },
+        {
+          "name": "_run_records"
+        },
+        {
+          "name": "dashboard"
+        },
+        {
+          "name": "_dashboard_payload"
+        },
+        {
+          "name": "projects"
+        },
+        {
+          "name": "project"
+        },
+        {
+          "name": "project_context"
+        },
+        {
+          "name": "project_change_summary"
+        },
+        {
+          "name": "refresh_project_memory"
+        },
+        {
+          "name": "auto_refresh_project_memory"
+        },
+        {
+          "name": "_project_test_results"
+        },
+        {
+          "name": "_artifact_download_url"
+        },
+        {
+          "name": "_detect_backend_ports"
+        },
+        {
+          "name": "project_delivery_evidence"
+        },
+        {
+          "name": "append"
+        },
+        {
+          "name": "project_structure"
+        },
+        {
+          "name": "walk"
+        },
+        {
+          "name": "project_file_preview"
+        },
+        {
+          "name": "runs"
+        },
+        {
+          "name": "run"
+        },
+        {
+          "name": "run_detail"
+        },
+        {
+          "name": "approvals"
+        },
+        {
+          "name": "artifacts"
+        },
+        {
+          "name": "artifact_download_path"
+        },
+        {
+          "name": "artifact_detail"
+        },
+        {
+          "name": "set_approval"
+        },
+        {
+          "name": "memory"
+        },
+        {
+          "name": "memory_search"
+        },
+        {
+          "name": "versions"
+        },
+        {
+          "name": "build"
+        },
+        {
+          "name": "_version_manifest_entry"
+        },
+        {
+          "name": "_version_gate_status"
+        },
+        {
+          "name": "version_detail"
+        },
+        {
+          "name": "version_download_path"
+        },
+        {
+          "name": "compare_versions"
+        },
+        {
+          "name": "restore_version"
+        },
+        {
+          "name": "persist_run"
+        },
+        {
+          "name": "append_log"
+        },
+        {
+          "name": "log_tail"
+        },
+        {
+          "name": "health_summary"
+        },
+        {
+          "name": "__init__"
+        },
+        {
+          "name": "health"
+        },
+        {
+          "name": "start"
+        },
+        {
+          "name": "retry"
+        },
+        {
+          "name": "cancel"
+        },
+        {
+          "name": "_queued_run_ids"
+        },
+        {
+          "name": "_active_run_ids"
+        },
+        {
+          "name": "_active_or_queued_project_runs"
+        },
+        {
+          "name": "_queued_run_summaries"
+        },
+        {
+          "name": "_mark_queue_complete"
+        },
+        {
+          "name": "_worker_loop"
+        },
+        {
+          "name": "_command"
+        },
+        {
+          "name": "_execute_via_core_service"
+        },
+        {
+          "name": "_execute"
+        },
+        {
+          "name": "health"
+        },
+        {
+          "name": "session"
+        },
+        {
+          "name": "session_login"
+        },
+        {
+          "name": "session_logout"
+        },
+        {
+          "name": "account"
+        },
+        {
+          "name": "accounts"
+        },
+        {
+          "name": "create_account"
+        },
+        {
+          "name": "update_account"
+        },
+        {
+          "name": "update_account_password"
+        },
+        {
+          "name": "dashboard"
+        },
+        {
+          "name": "workspaces"
+        },
+        {
+          "name": "catalogs"
+        },
+        {
+          "name": "workspace"
+        },
+        {
+          "name": "projects"
+        },
+        {
+          "name": "analyze_project"
+        },
+        {
+          "name": "create_project"
+        },
+        {
+          "name": "register_project"
+        },
+        {
+          "name": "project"
+        },
+        {
+          "name": "project_context"
+        },
+        {
+          "name": "refresh_project_memory"
+        },
+        {
+          "name": "project_change_summary"
+        },
+        {
+          "name": "auto_refresh_project_memory"
+        },
+        {
+          "name": "project_delivery_evidence"
+        },
+        {
+          "name": "project_structure"
+        },
+        {
+          "name": "project_file"
+        },
+        {
+          "name": "project_artifacts"
+        },
+        {
+          "name": "project_briefs"
+        },
+        {
+          "name": "create_project_brief"
+        },
+        {
+          "name": "project_brief_diff"
+        },
+        {
+          "name": "project_brief"
+        },
+        {
+          "name": "update_project_brief"
+        },
+        {
+          "name": "publish_project_brief"
+        },
+        {
+          "name": "submit_project_brief_review"
+        },
+        {
+          "name": "project_audit"
+        },
+        {
+          "name": "runs"
+        },
+        {
+          "name": "runner_health"
+        },
+        {
+          "name": "create_run"
+        },
+        {
+          "name": "retry_run"
+        },
+        {
+          "name": "cancel_run"
+        },
+        {
+          "name": "run_detail"
+        },
+        {
+          "name": "approvals"
+        },
+        {
+          "name": "approval_detail"
+        },
+        {
+          "name": "approval_decision"
+        },
+        {
+          "name": "memory"
+        },
+        {
+          "name": "memory_search"
+        },
+        {
+          "name": "notifications"
+        },
+        {
+          "name": "versions"
+        },
+        {
+          "name": "version_detail"
+        },
+        {
+          "name": "restore_version"
+        },
+        {
+          "name": "download_version_snapshot"
+        },
+        {
+          "name": "artifacts"
+        },
+        {
+          "name": "artifact_detail"
+        },
+        {
+          "name": "download_artifact"
+        },
+        {
+          "name": "storage_health"
+        },
+        {
+          "name": "audit"
+        },
+        {
+          "name": "compare_versions"
+        }
+      ]
+    },
+    {
+      "path": "final/next-env.d.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/next.config.js",
+      "language": "javascript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/playwright.config.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/postcss.config.js",
+      "language": "javascript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/scripts/run_e2e.py",
+      "language": "python",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "find_free_port"
+        },
+        {
+          "name": "wait_for_http"
+        },
+        {
+          "name": "terminate_process"
+        },
+        {
+          "name": "main"
+        }
+      ]
+    },
+    {
+      "path": "final/tailwind.config.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "final/tests/e2e/dashboard.spec.ts",
+      "language": "typescript",
+      "package": "",
+      "classes": [],
+      "functions": [
+        {
+          "name": "resetE2eData"
+        },
+        {
+          "name": "loginAsOwner"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-05-11T10:23:15.247899+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "project_root": "/workspace/project/web/ai-agent-web",
+  "final_project_root": "/workspace/project/web/ai-agent-web/final",
+  "stack_id": "web-nextjs",
+  "entrypoints": [
+    "final/control-plane/app/main.py"
+  ],
+  "services": [],
+  "tests": [],
+  "docs": [
+    "brief/assets/free-nextjs-admin-dashboard/README.md",
+    "final/README.md",
+    "brief/brief.md",
+    "brief/brief.v1.md",
+    "brief/brief.v10.md",
+    "brief/brief.v11.md",
+    "brief/brief.v12.md",
+    "brief/brief.v13.md"
+  ],
+  "updated_at": "2026-05-11T10:23:15.248416+00:00",
+  "source_file_count": 167
+}

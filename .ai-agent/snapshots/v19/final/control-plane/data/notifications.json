@@ -1,0 +1,232 @@
+[
+  {
+    "id": "notif-d34a78269d",
+    "kind": "run.launched",
+    "title": "atm-delivery-smoke-smoke-moydqcyk: run queued",
+    "detail": "Platform Owner launched brief.v2.md.",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:36.208772+00:00",
+    "status": "unread"
+  },
+  {
+    "id": "notif-0ebddb9111",
+    "kind": "brief.review_requested",
+    "title": "atm-delivery-smoke-smoke-moydatp4: brief.v2.md ready for review",
+    "detail": "Platform Owner submitted brief.v2.md for review.",
+    "status": "unread",
+    "severity": "warn",
+    "createdAt": "2026-05-09T13:16:25.196726+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-1cbd24e2fb",
+    "kind": "project.created",
+    "title": "ATM Delivery Smoke created",
+    "detail": "Platform Owner created project ATM Delivery Smoke.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:28.377976+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-277df044d1",
+    "kind": "project.created",
+    "title": "ATM Delivery Smoke created",
+    "detail": "Platform Owner created project ATM Delivery Smoke.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:22.276423+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-36e2428a1b",
+    "kind": "approval.updated",
+    "title": "Approval Approved",
+    "detail": "smoke-reviewer marked approval-da326ad063 as approved.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:34.520241+00:00",
+    "projectId": ""
+  },
+  {
+    "id": "notif-4762575a66",
+    "kind": "approval.updated",
+    "title": "Approval Approved",
+    "detail": "web-operator marked approval-766b9ce301 as approved.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T09:48:13.287785+00:00",
+    "projectId": ""
+  },
+  {
+    "id": "notif-6217320442",
+    "kind": "brief.review_requested",
+    "title": "atm-discussion-smoke-smoke-moydatp4: brief.v2.md ready for review",
+    "detail": "Platform Owner submitted brief.v2.md for review.",
+    "status": "unread",
+    "severity": "warn",
+    "createdAt": "2026-05-09T13:16:19.346337+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-661a8c66bb",
+    "kind": "approval.updated",
+    "title": "Approval Approved",
+    "detail": "smoke-reviewer marked approval-a73fccb4c4 as approved.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:27.186285+00:00",
+    "projectId": ""
+  },
+  {
+    "id": "notif-75461c2317",
+    "kind": "brief.created",
+    "title": "atm-delivery-smoke-smoke-moydqcyk: brief.v2.md created",
+    "detail": "Platform Owner created a new draft brief.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:29.793698+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-889b966305",
+    "kind": "brief.review_requested",
+    "title": "atm-discussion-smoke-smoke-moydqcyk: brief.v2.md ready for review",
+    "detail": "Platform Owner submitted brief.v2.md for review.",
+    "status": "unread",
+    "severity": "warn",
+    "createdAt": "2026-05-09T13:28:24.310293+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-9f066e3807",
+    "kind": "brief.published",
+    "title": "atm-discussion-smoke-smoke-moydatp4: brief.v2.md published",
+    "detail": "Platform Owner published brief.v2.md and made it executable from the web.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:21.298271+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-a8515cb2b6",
+    "kind": "brief.created",
+    "title": "atm-delivery-smoke-smoke-moydatp4: brief.v2.md created",
+    "detail": "Platform Owner created a new draft brief.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:23.603706+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-b4c97bb5e2",
+    "kind": "brief.created",
+    "title": "atm-discussion-smoke-smoke-moydatp4: brief.v2.md created",
+    "detail": "Platform Owner created a new draft brief.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:17.934825+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-b9a0accdb2",
+    "kind": "brief.published",
+    "title": "atm-discussion-smoke-smoke-moydqcyk: brief.v2.md published",
+    "detail": "Platform Owner published brief.v2.md and made it executable from the web.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:27.331018+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-b9bc865b4e",
+    "kind": "brief.published",
+    "title": "atm-delivery-smoke-smoke-moydatp4: brief.v2.md published",
+    "detail": "Platform Owner published brief.v2.md and made it executable from the web.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:27.564182+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-be73ded851",
+    "kind": "approval.updated",
+    "title": "Approval Approved",
+    "detail": "smoke-reviewer marked approval-80c3239348 as approved.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:20.968801+00:00",
+    "projectId": ""
+  },
+  {
+    "id": "notif-c86ed5f3ed",
+    "kind": "run.launched",
+    "title": "atm-delivery-smoke-smoke-moydatp4: run queued",
+    "detail": "Platform Owner launched brief.v2.md.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:28.530744+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydatp4"
+  },
+  {
+    "id": "notif-d77ebbacff",
+    "kind": "approval.updated",
+    "title": "Approval Approved",
+    "detail": "smoke-reviewer marked approval-577b6df216 as approved.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:26.997386+00:00",
+    "projectId": ""
+  },
+  {
+    "id": "notif-d81e6daf86",
+    "kind": "brief.published",
+    "title": "atm-delivery-smoke-smoke-moydqcyk: brief.v2.md published",
+    "detail": "Platform Owner published brief.v2.md and made it executable from the web.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:34.900642+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-da01992ea0",
+    "kind": "project.created",
+    "title": "ATM Discussion Smoke created",
+    "detail": "Platform Owner created project ATM Discussion Smoke.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:21.414724+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-e4d8ee8d4c",
+    "kind": "brief.created",
+    "title": "atm-discussion-smoke-smoke-moydqcyk: brief.v2.md created",
+    "detail": "Platform Owner created a new draft brief.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:28:22.845972+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-e99388fc87",
+    "kind": "brief.review_requested",
+    "title": "atm-delivery-smoke-smoke-moydqcyk: brief.v2.md ready for review",
+    "detail": "Platform Owner submitted brief.v2.md for review.",
+    "status": "unread",
+    "severity": "warn",
+    "createdAt": "2026-05-09T13:28:31.709511+00:00",
+    "projectId": "atm-delivery-smoke-smoke-moydqcyk"
+  },
+  {
+    "id": "notif-fe93d23714",
+    "kind": "project.created",
+    "title": "ATM Discussion Smoke created",
+    "detail": "Platform Owner created project ATM Discussion Smoke.",
+    "status": "unread",
+    "severity": "info",
+    "createdAt": "2026-05-09T13:16:16.709334+00:00",
+    "projectId": "atm-discussion-smoke-smoke-moydatp4"
+  }
+]
